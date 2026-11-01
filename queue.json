@@ -2356,128 +2356,18 @@
       "video": ""
     },
     {
-      "key": "2026-11-01__no-contact__chloe__01",
-      "date": "2026-11-01",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "chloe",
-      "number": "01",
-      "variant": "TR",
-      "accounts": [
-        "Chloe"
-      ],
-      "title": "",
-      "caption": "she said what i needed to hear 🤍 #nocontact #breakup #healingera #ex #fyp",
-      "music": "original sound - tatyanna",
-      "music_url": "",
-      "is_aigc": false,
-      "slides": [
-        "media/2026-11-01/no-contact/chloe/01/01.jpg",
-        "media/2026-11-01/no-contact/chloe/01/02.jpg",
-        "media/2026-11-01/no-contact/chloe/01/03.jpg"
-      ],
-      "video": ""
-    },
-    {
-      "key": "2026-11-01__no-contact__emma__01",
-      "date": "2026-11-01",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "emma",
-      "number": "01",
-      "variant": "AI",
-      "accounts": [
-        "Emma"
-      ],
-      "title": "day 7 and i'm still not texting him",
-      "caption": "one week down #nocontact #breakup #healing #ex #fyp",
-      "music": "original sound - appple",
-      "music_url": "",
-      "is_aigc": true,
-      "slides": [],
-      "video": "media/2026-11-01/no-contact/emma/01/video.mp4"
-    },
-    {
-      "key": "2026-11-01__no-contact__lily__01",
-      "date": "2026-11-01",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "lily",
-      "number": "01",
-      "variant": "AI",
-      "accounts": [
-        "Lily"
-      ],
-      "title": "when your phone buzzes at 1am and you pray it's not him (but kinda hope it is)",
-      "caption": "pray it's not him. kinda hope it is #nocontact #breakup #healing #ex #fyp",
-      "music": "original sound - appple",
-      "music_url": "",
-      "is_aigc": true,
-      "slides": [],
-      "video": "media/2026-11-01/no-contact/lily/01/video.mp4"
-    },
-    {
-      "key": "2026-11-01__no-contact__luna__01",
-      "date": "2026-11-01",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "luna",
-      "number": "01",
-      "variant": "TL",
-      "accounts": [
-        "Luna"
-      ],
-      "title": "day 39",
-      "caption": "39 days and he's suddenly sorry 🙃 #nocontact #breakup #theyalwayscomeback #healingjourney #fyp",
-      "music": "original sound - appple",
-      "music_url": "",
-      "is_aigc": false,
-      "slides": [
-        "media/2026-11-01/no-contact/luna/01/01.jpg",
-        "media/2026-11-01/no-contact/luna/01/02.jpg",
-        "media/2026-11-01/no-contact/luna/01/03.jpg",
-        "media/2026-11-01/no-contact/luna/01/04.jpg",
-        "media/2026-11-01/no-contact/luna/01/05.jpg",
-        "media/2026-11-01/no-contact/luna/01/06.jpg"
-      ],
-      "video": ""
-    },
-    {
-      "key": "2026-11-01__no-contact__mira__01",
-      "date": "2026-11-01",
-      "app": "no-contact",
-      "app_name": "Better off",
-      "format": "mira",
-      "number": "01",
-      "variant": "TR",
-      "accounts": [
-        "Mira"
-      ],
-      "title": "",
-      "caption": "a year of silence and he picks today 🙃 #nocontact #breakup #healingera #ex #fyp",
-      "music": "original sound - itgetssworse",
-      "music_url": "",
-      "is_aigc": false,
-      "slides": [
-        "media/2026-11-01/no-contact/mira/01/01.jpg",
-        "media/2026-11-01/no-contact/mira/01/02.jpg",
-        "media/2026-11-01/no-contact/mira/01/03.jpg"
-      ],
-      "video": ""
-    },
-    {
       "key": "2026-11-01__plant-doc__ava-sullivan__01",
       "date": "2026-11-01",
       "app": "plant-doc",
       "app_name": "Plipo",
       "format": "ava-sullivan",
       "number": "01",
-      "variant": "AS-WATER",
+      "variant": "AS-NORTH",
       "accounts": [
         "Ava Sullivan"
       ],
-      "title": "plants that root in water 💧",
-      "caption": "save this for your windowsill 💧 #planttok #plantcare #houseplants #plantparent #apartmentplants",
+      "title": "5 plants for a north-facing window ☁️",
+      "caption": "north window? try these ☁️ #planttok #plantcare #houseplants #plantparent #apartmentplants #lowlightplants",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
@@ -2497,12 +2387,12 @@
       "app_name": "Plipo",
       "format": "ava",
       "number": "01",
-      "variant": "A-MITES",
+      "variant": "A-MARKS",
       "accounts": [
         "Ava"
       ],
-      "title": "tiny dots under the leaves? 🕷️",
-      "caption": "check the undersides 🕷️ #planttok #plantcare #houseplants #plantparent #plantpests",
+      "title": "your leaves are talking 🍃",
+      "caption": "what each mark means 🍃 #planttok #plantcare #houseplants #plantparent #plantdiagnosis",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
@@ -2510,31 +2400,34 @@
         "media/2026-11-01/plant-doc/ava/01/01.jpg",
         "media/2026-11-01/plant-doc/ava/01/02.jpg",
         "media/2026-11-01/plant-doc/ava/01/03.jpg",
-        "media/2026-11-01/plant-doc/ava/01/04.jpg"
+        "media/2026-11-01/plant-doc/ava/01/04.jpg",
+        "media/2026-11-01/plant-doc/ava/01/05.jpg",
+        "media/2026-11-01/plant-doc/ava/01/06.jpg"
       ],
       "video": ""
     },
     {
-      "key": "2026-11-01__plant-doc__ava__02",
+      "key": "2026-11-01__plant-doc__david__01",
       "date": "2026-11-01",
       "app": "plant-doc",
       "app_name": "Plipo",
-      "format": "ava",
-      "number": "02",
-      "variant": "A-GNATS",
+      "format": "david",
+      "number": "01",
+      "variant": "D-THIRD-DIED",
       "accounts": [
-        "Ava"
+        "David"
       ],
-      "title": "tiny black flies? 🪰",
-      "caption": "it's fungus gnats, and it's the soil 🪰 #planttok #plantcare #houseplants #plantparent #plantpests",
+      "title": "my third plant just died 🪦",
+      "caption": "lessons from plant #3 🪦 #planttok #plantcare #houseplants #plantparent #plantdad",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
       "slides": [
-        "media/2026-11-01/plant-doc/ava/02/01.jpg",
-        "media/2026-11-01/plant-doc/ava/02/02.jpg",
-        "media/2026-11-01/plant-doc/ava/02/03.jpg",
-        "media/2026-11-01/plant-doc/ava/02/04.jpg"
+        "media/2026-11-01/plant-doc/david/01/01.jpg",
+        "media/2026-11-01/plant-doc/david/01/02.jpg",
+        "media/2026-11-01/plant-doc/david/01/03.jpg",
+        "media/2026-11-01/plant-doc/david/01/04.jpg",
+        "media/2026-11-01/plant-doc/david/01/05.jpg"
       ],
       "video": ""
     },
@@ -2545,12 +2438,12 @@
       "app_name": "Plipo",
       "format": "leaf-journal",
       "number": "01",
-      "variant": "L-POTHOS",
+      "variant": "LJ-SUNDAY",
       "accounts": [
         "Leaf Journal"
       ],
-      "title": "free pothos from one cutting 🌿",
-      "caption": "one cutting, a whole new plant 🌿 #planttok #plantcare #houseplants #plantparent #pothos",
+      "title": "things i do every sunday 🌿",
+      "caption": "my sunday plant routine 🌿 #planttok #plantcare #houseplants #plantparent #plantroutine",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
@@ -2558,31 +2451,33 @@
         "media/2026-11-01/plant-doc/leaf-journal/01/01.jpg",
         "media/2026-11-01/plant-doc/leaf-journal/01/02.jpg",
         "media/2026-11-01/plant-doc/leaf-journal/01/03.jpg",
-        "media/2026-11-01/plant-doc/leaf-journal/01/04.jpg"
+        "media/2026-11-01/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-01/plant-doc/leaf-journal/01/05.jpg"
       ],
       "video": ""
     },
     {
-      "key": "2026-11-01__plant-doc__leaf-journal__02",
+      "key": "2026-11-01__plant-doc__sam__01",
       "date": "2026-11-01",
       "app": "plant-doc",
       "app_name": "Plipo",
-      "format": "leaf-journal",
-      "number": "02",
-      "variant": "L-FEED",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-HERBS",
       "accounts": [
-        "Leaf Journal"
+        "Sam"
       ],
-      "title": "how i feed my plants 🌿",
-      "caption": "less than the bottle says 🌿 #planttok #plantcare #houseplants #plantparent #fertilizer",
+      "title": "balcony herbs that survive almost anything 🌿",
+      "caption": "easy balcony herbs 🌿 #planttok #plantcare #houseplants #plantparent #balconygarden #herbs",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
       "slides": [
-        "media/2026-11-01/plant-doc/leaf-journal/02/01.jpg",
-        "media/2026-11-01/plant-doc/leaf-journal/02/02.jpg",
-        "media/2026-11-01/plant-doc/leaf-journal/02/03.jpg",
-        "media/2026-11-01/plant-doc/leaf-journal/02/04.jpg"
+        "media/2026-11-01/plant-doc/sam/01/01.jpg",
+        "media/2026-11-01/plant-doc/sam/01/02.jpg",
+        "media/2026-11-01/plant-doc/sam/01/03.jpg",
+        "media/2026-11-01/plant-doc/sam/01/04.jpg",
+        "media/2026-11-01/plant-doc/sam/01/05.jpg"
       ],
       "video": ""
     },
@@ -2593,12 +2488,12 @@
       "app_name": "Plipo",
       "format": "sofia",
       "number": "01",
-      "variant": "S-SUCC",
+      "variant": "S-THIRSTY",
       "accounts": [
         "Sofia"
       ],
-      "title": "succulent watering 🌵",
-      "caption": "water less, but water well 🌵 #planttok #plantcare #houseplants #plantparent #succulents",
+      "title": "4 ways to tell your plant is thirsty 💧",
+      "caption": "check before you water 💧 #planttok #plantcare #houseplants #plantparent #wateringplants",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
@@ -2606,48 +2501,910 @@
         "media/2026-11-01/plant-doc/sofia/01/01.jpg",
         "media/2026-11-01/plant-doc/sofia/01/02.jpg",
         "media/2026-11-01/plant-doc/sofia/01/03.jpg",
-        "media/2026-11-01/plant-doc/sofia/01/04.jpg"
+        "media/2026-11-01/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-01/plant-doc/sofia/01/05.jpg",
+        "media/2026-11-01/plant-doc/sofia/01/06.jpg"
       ],
       "video": ""
     },
     {
-      "key": "2026-11-01__plant-doc__sofia__02",
-      "date": "2026-11-01",
+      "key": "2026-11-02__plant-doc__ava-sullivan__01",
+      "date": "2026-11-02",
       "app": "plant-doc",
       "app_name": "Plipo",
-      "format": "sofia",
-      "number": "02",
-      "variant": "S-CACTUS",
+      "format": "ava-sullivan",
+      "number": "01",
+      "variant": "AS-BATH",
       "accounts": [
-        "Sofia"
+        "Ava Sullivan"
       ],
-      "title": "cactus in winter 🌵",
-      "caption": "your cactus is resting 🌵 #planttok #plantcare #houseplants #plantparent #cactus",
+      "title": "4 plants for a small bathroom shelf 🛁",
+      "caption": "bathroom shelf plants 🛁 #planttok #plantcare #houseplants #plantparent #bathroomplants",
       "music": "pick a calm trending sound in-app",
       "music_url": "",
       "is_aigc": false,
       "slides": [
-        "media/2026-11-01/plant-doc/sofia/02/01.jpg",
-        "media/2026-11-01/plant-doc/sofia/02/02.jpg",
-        "media/2026-11-01/plant-doc/sofia/02/03.jpg",
-        "media/2026-11-01/plant-doc/sofia/02/04.jpg"
+        "media/2026-11-02/plant-doc/ava-sullivan/01/01.jpg",
+        "media/2026-11-02/plant-doc/ava-sullivan/01/02.jpg",
+        "media/2026-11-02/plant-doc/ava-sullivan/01/03.jpg",
+        "media/2026-11-02/plant-doc/ava-sullivan/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-02__plant-doc__ava__01",
+      "date": "2026-11-02",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava",
+      "number": "01",
+      "variant": "A-YELLOW",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "yellow leaves: 5 reasons 🍂",
+      "caption": "match the clue to the cause 🍂 #planttok #plantcare #houseplants #plantparent #yellowleaves",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-02/plant-doc/ava/01/01.jpg",
+        "media/2026-11-02/plant-doc/ava/01/02.jpg",
+        "media/2026-11-02/plant-doc/ava/01/03.jpg",
+        "media/2026-11-02/plant-doc/ava/01/04.jpg",
+        "media/2026-11-02/plant-doc/ava/01/05.jpg",
+        "media/2026-11-02/plant-doc/ava/01/06.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-02__plant-doc__david__01",
+      "date": "2026-11-02",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "david",
+      "number": "01",
+      "variant": "D-OVERWATER30",
+      "accounts": [
+        "David"
+      ],
+      "title": "i overwatered for 30 days 💦",
+      "caption": "30 days of overwatering 💦 #planttok #plantcare #houseplants #plantparent #overwatering",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-02/plant-doc/david/01/01.jpg",
+        "media/2026-11-02/plant-doc/david/01/02.jpg",
+        "media/2026-11-02/plant-doc/david/01/03.jpg",
+        "media/2026-11-02/plant-doc/david/01/04.jpg",
+        "media/2026-11-02/plant-doc/david/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-02__plant-doc__leaf-journal__01",
+      "date": "2026-11-02",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "leaf-journal",
+      "number": "01",
+      "variant": "LJ-SHELF",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "my plant shelf rules 🪴",
+      "caption": "shelf rules 🪴 #planttok #plantcare #houseplants #plantparent #plantshelf",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-02/plant-doc/leaf-journal/01/01.jpg",
+        "media/2026-11-02/plant-doc/leaf-journal/01/02.jpg",
+        "media/2026-11-02/plant-doc/leaf-journal/01/03.jpg",
+        "media/2026-11-02/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-02/plant-doc/leaf-journal/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-02__plant-doc__sam__01",
+      "date": "2026-11-02",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-BASIL",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "how to harvest basil without killing it 🌿",
+      "caption": "pinch, don't strip 🌿 #planttok #plantcare #houseplants #plantparent #basil #balconygarden",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-02/plant-doc/sam/01/01.jpg",
+        "media/2026-11-02/plant-doc/sam/01/02.jpg",
+        "media/2026-11-02/plant-doc/sam/01/03.jpg",
+        "media/2026-11-02/plant-doc/sam/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-02__plant-doc__sofia__01",
+      "date": "2026-11-02",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sofia",
+      "number": "01",
+      "variant": "S-DODONT-WATER",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "DOs and DON'Ts of watering houseplants 💧",
+      "caption": "quick watering rules 💧 #planttok #plantcare #houseplants #plantparent #wateringplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-02/plant-doc/sofia/01/01.jpg",
+        "media/2026-11-02/plant-doc/sofia/01/02.jpg",
+        "media/2026-11-02/plant-doc/sofia/01/03.jpg",
+        "media/2026-11-02/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-02/plant-doc/sofia/01/05.jpg",
+        "media/2026-11-02/plant-doc/sofia/01/06.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-03__plant-doc__ava-sullivan__01",
+      "date": "2026-11-03",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava-sullivan",
+      "number": "01",
+      "variant": "AS-BEDROOM",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "easy plants for a bedroom 🛏️",
+      "caption": "bedroom plants 🛏️ #planttok #plantcare #houseplants #plantparent #bedroomplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-03/plant-doc/ava-sullivan/01/01.jpg",
+        "media/2026-11-03/plant-doc/ava-sullivan/01/02.jpg",
+        "media/2026-11-03/plant-doc/ava-sullivan/01/03.jpg",
+        "media/2026-11-03/plant-doc/ava-sullivan/01/04.jpg",
+        "media/2026-11-03/plant-doc/ava-sullivan/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-03__plant-doc__ava__01",
+      "date": "2026-11-03",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava",
+      "number": "01",
+      "variant": "A-CRISPY",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "crispy leaf edges: 3 causes 🍂",
+      "caption": "3 causes of crispy edges 🍂 #planttok #plantcare #houseplants #plantparent #brownleaves",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-03/plant-doc/ava/01/01.jpg",
+        "media/2026-11-03/plant-doc/ava/01/02.jpg",
+        "media/2026-11-03/plant-doc/ava/01/03.jpg",
+        "media/2026-11-03/plant-doc/ava/01/04.jpg",
+        "media/2026-11-03/plant-doc/ava/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-03__plant-doc__david__01",
+      "date": "2026-11-03",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "david",
+      "number": "01",
+      "variant": "D-STARTER",
+      "accounts": [
+        "David"
+      ],
+      "title": "plant dad starter pack 🪴",
+      "caption": "5 things only 🪴 #planttok #plantcare #houseplants #plantparent #plantdad",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-03/plant-doc/david/01/01.jpg",
+        "media/2026-11-03/plant-doc/david/01/02.jpg",
+        "media/2026-11-03/plant-doc/david/01/03.jpg",
+        "media/2026-11-03/plant-doc/david/01/04.jpg",
+        "media/2026-11-03/plant-doc/david/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-03__plant-doc__leaf-journal__01",
+      "date": "2026-11-03",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "leaf-journal",
+      "number": "01",
+      "variant": "LJ-FIRSTPLANT",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "what i wish i knew before my first plant 🌱",
+      "caption": "before you buy your first plant 🌱 #planttok #plantcare #houseplants #plantparent #beginnerplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-03/plant-doc/leaf-journal/01/01.jpg",
+        "media/2026-11-03/plant-doc/leaf-journal/01/02.jpg",
+        "media/2026-11-03/plant-doc/leaf-journal/01/03.jpg",
+        "media/2026-11-03/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-03/plant-doc/leaf-journal/01/05.jpg",
+        "media/2026-11-03/plant-doc/leaf-journal/01/06.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-03__plant-doc__sam__01",
+      "date": "2026-11-03",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-TOMATO",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "container tomatoes: 5 mistakes 🍅",
+      "caption": "5 tomato mistakes 🍅 #planttok #plantcare #houseplants #plantparent #tomatoes #balconygarden",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-03/plant-doc/sam/01/01.jpg",
+        "media/2026-11-03/plant-doc/sam/01/02.jpg",
+        "media/2026-11-03/plant-doc/sam/01/03.jpg",
+        "media/2026-11-03/plant-doc/sam/01/04.jpg",
+        "media/2026-11-03/plant-doc/sam/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-03__plant-doc__sofia__01",
+      "date": "2026-11-03",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sofia",
+      "number": "01",
+      "variant": "S-SOILMIX",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "soil mix cheat sheet 🪴",
+      "caption": "what goes in which pot 🪴 #planttok #plantcare #houseplants #plantparent #pottingmix",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-03/plant-doc/sofia/01/01.jpg",
+        "media/2026-11-03/plant-doc/sofia/01/02.jpg",
+        "media/2026-11-03/plant-doc/sofia/01/03.jpg",
+        "media/2026-11-03/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-03/plant-doc/sofia/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-04__plant-doc__ava-sullivan__01",
+      "date": "2026-11-04",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava-sullivan",
+      "number": "01",
+      "variant": "AS-DARK",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "plants for a dark apartment corner 🌑",
+      "caption": "dark corner? 🌑 #planttok #plantcare #houseplants #plantparent #lowlightplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-04/plant-doc/ava-sullivan/01/01.jpg",
+        "media/2026-11-04/plant-doc/ava-sullivan/01/02.jpg",
+        "media/2026-11-04/plant-doc/ava-sullivan/01/03.jpg",
+        "media/2026-11-04/plant-doc/ava-sullivan/01/04.jpg",
+        "media/2026-11-04/plant-doc/ava-sullivan/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-04__plant-doc__ava__01",
+      "date": "2026-11-04",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava",
+      "number": "01",
+      "variant": "A-DROOP",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "drooping plant: thirsty or drowning? 💧",
+      "caption": "thirsty or drowning? 💧 #planttok #plantcare #houseplants #plantparent #wateringplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-04/plant-doc/ava/01/01.jpg",
+        "media/2026-11-04/plant-doc/ava/01/02.jpg",
+        "media/2026-11-04/plant-doc/ava/01/03.jpg",
+        "media/2026-11-04/plant-doc/ava/01/04.jpg",
+        "media/2026-11-04/plant-doc/ava/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-04__plant-doc__david__01",
+      "date": "2026-11-04",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "david",
+      "number": "01",
+      "variant": "D-OVERWATER-SIGNS",
+      "accounts": [
+        "David"
+      ],
+      "title": "signs you're overwatering 💧",
+      "caption": "i missed all 4 💧 #planttok #plantcare #houseplants #plantparent #overwatering",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-04/plant-doc/david/01/01.jpg",
+        "media/2026-11-04/plant-doc/david/01/02.jpg",
+        "media/2026-11-04/plant-doc/david/01/03.jpg",
+        "media/2026-11-04/plant-doc/david/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-04__plant-doc__leaf-journal__01",
+      "date": "2026-11-04",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "leaf-journal",
+      "number": "01",
+      "variant": "LJ-MISTAKES",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "plant mistakes from my first year, ranked 🥀",
+      "caption": "my first year of plant mistakes 🥀 #planttok #plantcare #houseplants #plantparent #plantmistakes",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-04/plant-doc/leaf-journal/01/01.jpg",
+        "media/2026-11-04/plant-doc/leaf-journal/01/02.jpg",
+        "media/2026-11-04/plant-doc/leaf-journal/01/03.jpg",
+        "media/2026-11-04/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-04/plant-doc/leaf-journal/01/05.jpg",
+        "media/2026-11-04/plant-doc/leaf-journal/01/06.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-04__plant-doc__sam__01",
+      "date": "2026-11-04",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-REGROW",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "5 herbs and greens you can regrow from scraps 🌱",
+      "caption": "regrow from scraps 🌱 #planttok #plantcare #houseplants #plantparent #regrow #kitchenscraps",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-04/plant-doc/sam/01/01.jpg",
+        "media/2026-11-04/plant-doc/sam/01/02.jpg",
+        "media/2026-11-04/plant-doc/sam/01/03.jpg",
+        "media/2026-11-04/plant-doc/sam/01/04.jpg",
+        "media/2026-11-04/plant-doc/sam/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-04__plant-doc__sofia__01",
+      "date": "2026-11-04",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sofia",
+      "number": "01",
+      "variant": "S-REPOT",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "5 signs it's time to repot 🪴",
+      "caption": "check the roots 🪴 #planttok #plantcare #houseplants #plantparent #repotting",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-04/plant-doc/sofia/01/01.jpg",
+        "media/2026-11-04/plant-doc/sofia/01/02.jpg",
+        "media/2026-11-04/plant-doc/sofia/01/03.jpg",
+        "media/2026-11-04/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-04/plant-doc/sofia/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-05__plant-doc__ava-sullivan__01",
+      "date": "2026-11-05",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava-sullivan",
+      "number": "01",
+      "variant": "AS-RENTER",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "renter-friendly plant checklist 🏠",
+      "caption": "no drilling needed 🏠 #planttok #plantcare #houseplants #plantparent #renterfriendly",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-05/plant-doc/ava-sullivan/01/01.jpg",
+        "media/2026-11-05/plant-doc/ava-sullivan/01/02.jpg",
+        "media/2026-11-05/plant-doc/ava-sullivan/01/03.jpg",
+        "media/2026-11-05/plant-doc/ava-sullivan/01/04.jpg",
+        "media/2026-11-05/plant-doc/ava-sullivan/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-05__plant-doc__ava__01",
+      "date": "2026-11-05",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava",
+      "number": "01",
+      "variant": "A-POWDER",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "white powder on your leaves? 🤍",
+      "caption": "is it mildew? 🤍 #planttok #plantcare #houseplants #plantparent #powderymildew",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-05/plant-doc/ava/01/01.jpg",
+        "media/2026-11-05/plant-doc/ava/01/02.jpg",
+        "media/2026-11-05/plant-doc/ava/01/03.jpg",
+        "media/2026-11-05/plant-doc/ava/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-05__plant-doc__david__01",
+      "date": "2026-11-05",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "david",
+      "number": "01",
+      "variant": "D-NO-SCHEDULE",
+      "accounts": [
+        "David"
+      ],
+      "title": "i stopped watering on a schedule 🗓️",
+      "caption": "what i do instead 🗓️ #planttok #plantcare #houseplants #plantparent #wateringplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-05/plant-doc/david/01/01.jpg",
+        "media/2026-11-05/plant-doc/david/01/02.jpg",
+        "media/2026-11-05/plant-doc/david/01/03.jpg",
+        "media/2026-11-05/plant-doc/david/01/04.jpg",
+        "media/2026-11-05/plant-doc/david/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-05__plant-doc__leaf-journal__01",
+      "date": "2026-11-05",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "leaf-journal",
+      "number": "01",
+      "variant": "LJ-WEEKLY",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "my 10 minute weekly plant check ⏱️",
+      "caption": "10 minutes a week ⏱️ #planttok #plantcare #houseplants #plantparent #plantcheck",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-05/plant-doc/leaf-journal/01/01.jpg",
+        "media/2026-11-05/plant-doc/leaf-journal/01/02.jpg",
+        "media/2026-11-05/plant-doc/leaf-journal/01/03.jpg",
+        "media/2026-11-05/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-05/plant-doc/leaf-journal/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-05__plant-doc__sam__01",
+      "date": "2026-11-05",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-PEPPER",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "pepper plants on a balcony 🌶️",
+      "caption": "sun and water for peppers 🌶️ #planttok #plantcare #houseplants #plantparent #peppers #balconygarden",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-05/plant-doc/sam/01/01.jpg",
+        "media/2026-11-05/plant-doc/sam/01/02.jpg",
+        "media/2026-11-05/plant-doc/sam/01/03.jpg",
+        "media/2026-11-05/plant-doc/sam/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-05__plant-doc__sofia__01",
+      "date": "2026-11-05",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sofia",
+      "number": "01",
+      "variant": "S-DODONT-WINTER",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "DOs and DON'Ts of winter plant care ❄️",
+      "caption": "winter plant rules ❄️ #planttok #plantcare #houseplants #plantparent #winterplantcare",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-05/plant-doc/sofia/01/01.jpg",
+        "media/2026-11-05/plant-doc/sofia/01/02.jpg",
+        "media/2026-11-05/plant-doc/sofia/01/03.jpg",
+        "media/2026-11-05/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-05/plant-doc/sofia/01/05.jpg",
+        "media/2026-11-05/plant-doc/sofia/01/06.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-06__plant-doc__ava-sullivan__01",
+      "date": "2026-11-06",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava-sullivan",
+      "number": "01",
+      "variant": "AS-HANGING",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "3 hanging plants for tiny apartments 🪴",
+      "caption": "hang it up 🪴 #planttok #plantcare #houseplants #plantparent #hangingplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-06/plant-doc/ava-sullivan/01/01.jpg",
+        "media/2026-11-06/plant-doc/ava-sullivan/01/02.jpg",
+        "media/2026-11-06/plant-doc/ava-sullivan/01/03.jpg",
+        "media/2026-11-06/plant-doc/ava-sullivan/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-06__plant-doc__ava__01",
+      "date": "2026-11-06",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava",
+      "number": "01",
+      "variant": "A-CURL",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "curling leaves: 4 causes 🍃",
+      "caption": "why are my leaves curling? 🍃 #planttok #plantcare #houseplants #plantparent #curlingleaves",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-06/plant-doc/ava/01/01.jpg",
+        "media/2026-11-06/plant-doc/ava/01/02.jpg",
+        "media/2026-11-06/plant-doc/ava/01/03.jpg",
+        "media/2026-11-06/plant-doc/ava/01/04.jpg",
+        "media/2026-11-06/plant-doc/ava/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-06__plant-doc__david__01",
+      "date": "2026-11-06",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "david",
+      "number": "01",
+      "variant": "D-FORGET",
+      "accounts": [
+        "David"
+      ],
+      "title": "5 easy plants for people who forget 😅",
+      "caption": "for the forgetful 😅 #planttok #plantcare #houseplants #plantparent #easyplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-06/plant-doc/david/01/01.jpg",
+        "media/2026-11-06/plant-doc/david/01/02.jpg",
+        "media/2026-11-06/plant-doc/david/01/03.jpg",
+        "media/2026-11-06/plant-doc/david/01/04.jpg",
+        "media/2026-11-06/plant-doc/david/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-06__plant-doc__leaf-journal__01",
+      "date": "2026-11-06",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "leaf-journal",
+      "number": "01",
+      "variant": "LJ-BUYING",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "what to ask before you buy a plant 🛒",
+      "caption": "before you buy 🛒 #planttok #plantcare #houseplants #plantparent #plantshopping",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-06/plant-doc/leaf-journal/01/01.jpg",
+        "media/2026-11-06/plant-doc/leaf-journal/01/02.jpg",
+        "media/2026-11-06/plant-doc/leaf-journal/01/03.jpg",
+        "media/2026-11-06/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-06/plant-doc/leaf-journal/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-06__plant-doc__sam__01",
+      "date": "2026-11-06",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-MINT",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "mint takes over: how to stop it 🌿",
+      "caption": "contain your mint 🌿 #planttok #plantcare #houseplants #plantparent #mint #balconygarden",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-06/plant-doc/sam/01/01.jpg",
+        "media/2026-11-06/plant-doc/sam/01/02.jpg",
+        "media/2026-11-06/plant-doc/sam/01/03.jpg",
+        "media/2026-11-06/plant-doc/sam/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-06__plant-doc__sofia__01",
+      "date": "2026-11-06",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sofia",
+      "number": "01",
+      "variant": "S-LIGHT-MEANS",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "what 'bright indirect light' means ☀️",
+      "caption": "bright indirect light, explained ☀️ #planttok #plantcare #houseplants #plantparent #plantlight",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-06/plant-doc/sofia/01/01.jpg",
+        "media/2026-11-06/plant-doc/sofia/01/02.jpg",
+        "media/2026-11-06/plant-doc/sofia/01/03.jpg",
+        "media/2026-11-06/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-06/plant-doc/sofia/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-07__plant-doc__ava-sullivan__01",
+      "date": "2026-11-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava-sullivan",
+      "number": "01",
+      "variant": "AS-AWAY",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "how to leave your plants for a week ✈️",
+      "caption": "going away? ✈️ #planttok #plantcare #houseplants #plantparent #plantsitter",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-07/plant-doc/ava-sullivan/01/01.jpg",
+        "media/2026-11-07/plant-doc/ava-sullivan/01/02.jpg",
+        "media/2026-11-07/plant-doc/ava-sullivan/01/03.jpg",
+        "media/2026-11-07/plant-doc/ava-sullivan/01/04.jpg",
+        "media/2026-11-07/plant-doc/ava-sullivan/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-07__plant-doc__ava__01",
+      "date": "2026-11-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "ava",
+      "number": "01",
+      "variant": "A-BLACKSTEM",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "black stems at the base 🖤",
+      "caption": "check the roots 🖤 #planttok #plantcare #houseplants #plantparent #rootrot",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-07/plant-doc/ava/01/01.jpg",
+        "media/2026-11-07/plant-doc/ava/01/02.jpg",
+        "media/2026-11-07/plant-doc/ava/01/03.jpg",
+        "media/2026-11-07/plant-doc/ava/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-07__plant-doc__david__01",
+      "date": "2026-11-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "david",
+      "number": "01",
+      "variant": "D-DRAINAGE",
+      "accounts": [
+        "David"
+      ],
+      "title": "what 'drainage hole' actually means 🕳️",
+      "caption": "drainage holes, explained 🕳️ #planttok #plantcare #houseplants #plantparent #drainage",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-07/plant-doc/david/01/01.jpg",
+        "media/2026-11-07/plant-doc/david/01/02.jpg",
+        "media/2026-11-07/plant-doc/david/01/03.jpg",
+        "media/2026-11-07/plant-doc/david/01/04.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-07__plant-doc__leaf-journal__01",
+      "date": "2026-11-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "leaf-journal",
+      "number": "01",
+      "variant": "LJ-HAPPY",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "quiet signs a plant is happy 🌿",
+      "caption": "signs of a happy plant 🌿 #planttok #plantcare #houseplants #plantparent #happyplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-07/plant-doc/leaf-journal/01/01.jpg",
+        "media/2026-11-07/plant-doc/leaf-journal/01/02.jpg",
+        "media/2026-11-07/plant-doc/leaf-journal/01/03.jpg",
+        "media/2026-11-07/plant-doc/leaf-journal/01/04.jpg",
+        "media/2026-11-07/plant-doc/leaf-journal/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-07__plant-doc__sam__01",
+      "date": "2026-11-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sam",
+      "number": "01",
+      "variant": "SAM-COMPOST",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "composting on a balcony 🍂",
+      "caption": "what goes in the bin 🍂 #planttok #plantcare #houseplants #plantparent #composting #balconygarden",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-07/plant-doc/sam/01/01.jpg",
+        "media/2026-11-07/plant-doc/sam/01/02.jpg",
+        "media/2026-11-07/plant-doc/sam/01/03.jpg",
+        "media/2026-11-07/plant-doc/sam/01/04.jpg",
+        "media/2026-11-07/plant-doc/sam/01/05.jpg"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-11-07__plant-doc__sofia__01",
+      "date": "2026-11-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "sofia",
+      "number": "01",
+      "variant": "S-NPK",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "fertilizer cheat sheet: N-P-K 🌱",
+      "caption": "N-P-K in plain words 🌱 #planttok #plantcare #houseplants #plantparent #fertilizer",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-11-07/plant-doc/sofia/01/01.jpg",
+        "media/2026-11-07/plant-doc/sofia/01/02.jpg",
+        "media/2026-11-07/plant-doc/sofia/01/03.jpg",
+        "media/2026-11-07/plant-doc/sofia/01/04.jpg",
+        "media/2026-11-07/plant-doc/sofia/01/05.jpg"
       ],
       "video": ""
     }
   ],
   "registry": [
-    {
-      "app": "no-contact",
-      "app_name": "Better off",
-      "accounts": [
-        "Peyton",
-        "Mira",
-        "Chloe",
-        "Luna",
-        "Emma",
-        "Lily"
-      ]
-    },
     {
       "app": "plant-doc",
       "app_name": "Plipo",
@@ -2655,9 +3412,11 @@
         "Sofia",
         "Ava",
         "Leaf Journal",
-        "Ava Sullivan"
+        "Ava Sullivan",
+        "David",
+        "Sam"
       ]
     }
   ],
-  "generated": "2026-10-31T19:30:26"
+  "generated": "2026-11-01T09:19:05"
 }
