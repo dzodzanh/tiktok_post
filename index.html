@@ -93,6 +93,8 @@
   .btn.ghost { background: var(--bg); color: var(--ink); border: 1px solid var(--line); }
   .btn:disabled { opacity: .55; cursor: default; }
   .note { color: var(--muted); font-size: .8rem; margin: 0; }
+  .warm { margin: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; font-size: .9rem; }
+  .warm b { font-variant-numeric: tabular-nums; }
   .empty-state { text-align: center; color: var(--muted); padding: 32px 8px; border: 1px dashed var(--line); border-radius: 16px; }
 
   .how { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
@@ -130,6 +132,7 @@
       <div class="nav-row"><span class="label">Tài khoản</span><div class="chips" id="accounts" role="group" aria-label="Tài khoản"></div></div>
       <div class="nav-row"><span class="label">Ngày</span><div class="chips" id="dates" role="group" aria-label="Ngày"></div></div>
     </div>
+    <p class="warm" id="warm" hidden></p>
     <p class="note" id="built"></p>
   </header>
 
@@ -420,13 +423,27 @@ function render() {
     () => { state.date = d; render(); },
     acctPosts.filter(p => p.date === d).length)) : [noneChip("Chưa có bài")]));
 
+  // Warm-up (Drive, Lock in): số ngày đã có phiên thật, đọc từ log lúc dựng trang.
+  const warm = ((state.registry.find(r => r.app === state.app) || {}).warmup || {})[state.account];
+  const warmEl = $("#warm");
+  warmEl.hidden = !warm;
+  if (warm) {
+    const dm = s => s ? `${s.slice(6, 8)}.${s.slice(4, 6)}` : "";
+    warmEl.innerHTML = "";
+    const b = document.createElement("b"); b.textContent = `${warm.days}/${warm.total} ngày`;
+    warmEl.append("Đã warm-up ", b,
+      ` · bắt đầu ${fmtDate(warm.start)}` + (warm.last ? ` · phiên gần nhất ${dm(warm.last)}` : " · chưa có phiên nào"));
+  }
+
   const shown = acctPosts.filter(p => p.date === state.date);
 
   const list = $("#list");
   if (!shown.length) {
     list.innerHTML = "";
     const e = document.createElement("div"); e.className = "empty-state";
-    e.textContent = state.account
+    e.textContent = warm
+      ? `${state.account} đang warm-up, chưa đăng bài.`
+      : state.account
       ? `${state.account} chưa có bài nào trong hàng chờ. Nhắn Madison “chuẩn bị bài cho ${state.account}” để thêm.`
       : "App này chưa có tài khoản TikTok nào. Thêm tài khoản rồi nhắn Madison chuẩn bị bài.";
     list.appendChild(e);
