@@ -52,9 +52,9 @@
       "warmup": {
         "kevinbenvenuti1": {
           "start": "2026-11-29",
-          "days": 1,
+          "days": 2,
           "total": 14,
-          "last": "20261129"
+          "last": "20261130"
         },
         "kaylabeniquez": {
           "start": "2026-11-29",
@@ -65,5 +65,5 @@
       }
     }
   ],
-  "generated": "2026-12-01T00:00:25"
+  "generated": "2026-12-01T00:07:10"
 }
