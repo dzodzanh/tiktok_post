@@ -203,25 +203,6 @@
   ],
   "registry": [
     {
-      "app": "crossi",
-      "app_name": "Crossi",
-      "accounts": [
-        "A",
-        "B"
-      ]
-    },
-    {
-      "app": "no-contact",
-      "app_name": "Better off",
-      "accounts": [
-        "Mira",
-        "Chloe",
-        "Luna",
-        "Emma",
-        "Lily"
-      ]
-    },
-    {
       "app": "plant-doc",
       "app_name": "Plipo",
       "accounts": [
@@ -232,66 +213,7 @@
         "David",
         "Sam"
       ]
-    },
-    {
-      "app": "stombers",
-      "app_name": "Stombers",
-      "accounts": [
-        "A",
-        "B"
-      ]
-    },
-    {
-      "app": "drive",
-      "app_name": "Drive",
-      "accounts": [
-        "waynerichardson734",
-        "kevingutierrez5013",
-        "kelsey.charleston6"
-      ],
-      "warmup": {
-        "waynerichardson734": {
-          "start": "2026-11-29",
-          "days": 6,
-          "total": 14,
-          "last": "20261205"
-        },
-        "kevingutierrez5013": {
-          "start": "2026-11-29",
-          "days": 6,
-          "total": 14,
-          "last": "20261205"
-        },
-        "kelsey.charleston6": {
-          "start": "2026-11-29",
-          "days": 6,
-          "total": 14,
-          "last": "20261205"
-        }
-      }
-    },
-    {
-      "app": "lockin",
-      "app_name": "Lock in",
-      "accounts": [
-        "kevinbenvenuti1",
-        "kaylabeniquez"
-      ],
-      "warmup": {
-        "kevinbenvenuti1": {
-          "start": "2026-11-29",
-          "days": 6,
-          "total": 14,
-          "last": "20261205"
-        },
-        "kaylabeniquez": {
-          "start": "2026-11-29",
-          "days": 6,
-          "total": 14,
-          "last": "20261205"
-        }
-      }
     }
   ],
-  "generated": "2026-12-05T18:34:07"
+  "generated": "2026-12-05T19:32:22"
 }
