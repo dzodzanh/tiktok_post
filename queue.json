@@ -235,6 +235,40 @@
       "video": ""
     },
     {
+      "key": "2026-12-08__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-08",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "christmas cactus limp and not blooming: which one is yours",
+      "caption": "Three look-alikes on one cactus 🎄 #planttok #plantcare #houseplants #plantparent #christmascactus",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-08/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-08/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-08/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-08/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-08/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-08/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "christmas cactus limp and not blooming? which one is yours 🎄",
+        "1 · no buds, but it looks healthy\nit needs long dark nights and cooler air for a few weeks to set buds. keep it away from lamps in the evening.",
+        "2 · fuzzy threads at the stem joints\ntan threads are normal aerial roots. white cottony blobs are mealybugs: isolate it and wipe them off.",
+        "3 · limp, wrinkled segments\nsoil too dry or too wet for too long. feel a few centimetres down before watering and pour away standing water.",
+        "mine was limp and I couldn't tell why, so I scanned it: mealybugs. day 1: isolate it and check the stems and leaf joints.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
       "key": "2026-12-08__plant-doc__f3-mistake-i-made__01",
       "date": "2026-12-08",
       "app": "plant-doc",
@@ -263,6 +297,38 @@
         "scanned it when it got worse: water stress, likely underwatering. low light was the other suspect.",
         "what to do\nfeel the soil a few centimetres down before deciding. dry = water thoroughly and let it drain; wet = wait. skip the fixed schedule.",
         "droopy can mean thirsty or drowning. check the soil first"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-08__plant-doc__f3-mistake-i-made__02",
+      "date": "2026-12-08",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "the foil on my poinsettia drowned it",
+      "caption": "Pretty foil, wet roots 🎄 #planttok #plantcare #houseplants #plantparent #poinsettia",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-08/plant-doc/f3-mistake-i-made/02/01.jpg",
+        "media/2026-12-08/plant-doc/f3-mistake-i-made/02/02.jpg",
+        "media/2026-12-08/plant-doc/f3-mistake-i-made/02/03.jpg",
+        "media/2026-12-08/plant-doc/f3-mistake-i-made/02/04.jpg",
+        "media/2026-12-08/plant-doc/f3-mistake-i-made/02/05.jpg"
+      ],
+      "slide_text": [
+        "the foil on my poinsettia drowned it 🎄",
+        "what I did\nleft it in the shiny foil and watered it like any other plant.",
+        "scanned it when the leaves started falling: severe water stress, likely from roots staying too wet.",
+        "what to do\ntake the foil off or poke holes in it, and pour away any water sitting in the outer pot after watering. feel the soil first.",
+        "pretty foil, wet roots"
       ],
       "video": ""
     },
@@ -301,6 +367,40 @@
       "video": ""
     },
     {
+      "key": "2026-12-08__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-08",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "aloe turning brown and soft: don't bin it yet",
+      "caption": "Soft and brown is usually water, not the end 🌵 #planttok #plantcare #houseplants #plantparent #aloe",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "aloe turning brown and soft? don't bin it yet 🌵",
+        "firm, plump leaves\nany leaf that's still firm and green can be saved. cut off the mushy ones.",
+        "the roots\nslide it out: firm, light roots = alive. dark, mushy, smelly ones = rot, trim them off.",
+        "the base\nsoft and brown at the bottom means rot is climbing. cut above it into firm green tissue and let the cut dry for a few days.",
+        "mine had gone soft and brown, so I scanned it: likely root rot from overly wet soil. today: check the soil and empty the saucer.",
+        "one firm leaf or a pup can start over"
+      ],
+      "video": ""
+    },
+    {
       "key": "2026-12-09__plant-doc__f2-which-one-is-yours__01",
       "date": "2026-12-09",
       "app": "plant-doc",
@@ -330,6 +430,40 @@
         "2 · cold draft or heater\ntemperature swings → a steady spot, away from vents and cold glass.",
         "3 · soil soaked or bone dry\nuneven watering → water when the top feels dry, never let it sit in water.",
         "mine was dropping buds, so I scanned it: flower bud drop. day 1: keep the plant in place.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-09__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-09",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "peace lily drooping: overwatering or underwatering, which one is yours",
+      "caption": "Same droop, opposite causes 💧 #planttok #plantcare #houseplants #plantparent #peacelily",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-09/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-09/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-09/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-09/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-09/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-09/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "peace lily drooping: overwatering or underwatering? which one is yours 💧",
+        "1 · yellow lower leaves + wet soil\noverwatering → stop watering, empty the saucer and let the top dry before the next drink.",
+        "2 · limp + dry soil + crispy brown patches\nunderwatering → water slowly until it drains out of the bottom. it usually perks up within hours.",
+        "3 · limp + damp soil + soft base\npossible rot → slide it out: firm white roots are fine, brown mushy ones get trimmed.",
+        "mine looked like 1 and 2 at once, so I scanned it: wilting from likely underwatering. overwatering was the other suspect.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -431,6 +565,840 @@
         "rootbound is fixable with one bigger pot"
       ],
       "video": ""
+    },
+    {
+      "key": "2026-12-09__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-09",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "rosemary going brown from the bottom: don't pull it yet",
+      "caption": "Rosemary is picky indoors 🌿 #planttok #plantcare #houseplants #plantparent #rosemary",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-09/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-09/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-09/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-09/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-09/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-09/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "rosemary going brown from the bottom? don't pull it yet 🌿",
+        "green tips\nsoft, flexible green tips mean there is still life in the plant.",
+        "the stems\nbend, don't snap. a snapping, dry stem is dead, a bendy one is alive.",
+        "the smell\nrub a sprig: if it still smells strongly of rosemary, that branch is alive.",
+        "mine was brown from the bottom, so I scanned it: overwatering with likely root stress. today: let excess water drain away.",
+        "green tips, still in the game"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-10__plant-doc__f2-which-one-is-yours__01",
+      "date": "2026-12-10",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "spider plant with brown tips: which one is yours",
+      "caption": "Brown tips are a clue, not a death sentence 🕷️ #planttok #plantcare #houseplants #plantparent #spiderplant\n\n📷 Keith Williamson · CC BY 2.0",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/01/01.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/01/02.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/01/03.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/01/04.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/01/05.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/01/06.jpg"
+      ],
+      "slide_text": [
+        "spider plant with brown tips? which one is yours 🕷️",
+        "1 · crispy tips, soil bone dry\nunderwatering or dry air → water slowly until it drains, and keep it away from heaters.",
+        "2 · only the tips are brown, soil is fine\nminerals in tap water → use filtered or rain water, trim just the brown bit.",
+        "3 · roots packed tight, dries out fast\nrootbound → repot one size up.",
+        "mine had crispy tips and dry soil, so I scanned it: water stress, likely from drying out. day 1: check the soil and water if dry.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-10__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-10",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "white fuzzy stuff on your plant: which one is yours",
+      "caption": "Not all white stuff is the same problem 🔍 #planttok #plantcare #houseplants #plantparent #plantpests",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-10/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "white fuzzy stuff on your plant? which one is yours 🔍",
+        "1 · cottony blobs on stems and joints\nmealybugs → dab them off with a cotton swab and isolate the plant.",
+        "2 · white fuzz on the soil\nmould from soil that stays wet → let it dry out, add air, water less.",
+        "3 · white crust on the pot rim\nminerals from tap water → not a pest, just wipe it off.",
+        "mine was on the pads of my cactus, so I scanned it: scale insect infestation (mealybugs fit too). day 1: isolate the cactus.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-10__plant-doc__f3-mistake-i-made__01",
+      "date": "2026-12-10",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "notes: I threw out my amaryllis bulb after it bloomed",
+      "caption": "Notes: the bulb was fine, I binned it too early 🌺 #planttok #plantcare #houseplants #plantparent #amaryllis\n\n📷 Dwight Sipler · CC BY 2.0",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/01/01.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/01/02.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/01/03.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/01/04.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/01/05.jpg"
+      ],
+      "slide_text": [
+        "notes: I threw out my amaryllis bulb after it bloomed. it could have bloomed again 🌺",
+        "what I thought\none bloom and done.",
+        "scanned the next one after it bloomed: looks healthy. bulb and leaves, no sign of disease or pests.",
+        "what to do\ncut the flower stalk once it fades, keep the leaves, give it bright light and water when the top is dry. later rest it cool and dry, then restart.",
+        "not every bulb reblooms, but most get binned too early"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-10__plant-doc__f3-mistake-i-made__02",
+      "date": "2026-12-10",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "I left my balcony pots out in december like it was still summer",
+      "caption": "Cold + wet = trouble 💧 #planttok #plantcare #houseplants #plantparent #balcony",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/02/01.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/02/02.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/02/03.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/02/04.jpg",
+        "media/2026-12-10/plant-doc/f3-mistake-i-made/02/05.jpg"
+      ],
+      "slide_text": [
+        "I left my balcony pots out in december and kept watering like it was summer. this is what was left 💧",
+        "what I did\nsame watering, pots left outside one night too many.",
+        "scanned the worst pot: frost damage. leaf edges turn brown and crisp after a cold snap. day 1: trim the fully brown, crisp leaves.",
+        "what to do\nwater only when the top of the soil is dry, make sure the pot drains, and bring pots in or shelter them on freezing nights.",
+        "winter plants drink like they're asleep"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-10__plant-doc__f6-dont-toss-it-yet__01",
+      "date": "2026-12-10",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "orchid roots going mushy: don't throw it out yet",
+      "caption": "Cut the mush, keep the firm ones 🌸 #planttok #plantcare #houseplants #plantparent #orchid",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/01/01.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/01/02.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/01/03.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/01/04.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/01/05.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/01/06.jpg"
+      ],
+      "slide_text": [
+        "orchid roots going mushy? don't throw it out yet 🌸",
+        "green or silvery roots\nany roots left that are firm and green or silvery = it can recover.",
+        "firm leaves\nleaves still firm, not wrinkled = the plant is still alive.",
+        "the base\ncrown not black or soft = savable.",
+        "mine had mostly mushy roots, so I scanned it: root rot, act now. day 1: trim the soft, damaged roots and keep the firm ones.",
+        "three healthy roots can be enough"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-10__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-10",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "pothos cuttings going mushy: don't toss them yet",
+      "caption": "Too wet is the enemy of cuttings 🌱 #planttok #plantcare #houseplants #plantparent #pothos",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-10/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "pothos cuttings going mushy? don't toss them yet 🌱",
+        "the top node\nfirm and green above the mush = cut there and restart.",
+        "any root\none white root means the cutting is still working.",
+        "the water\ncloudy or smelly = change it and rinse the jar.",
+        "when I potted a rooted cutting the soil stayed damp and went mouldy, so I scanned it: surface mold from persistently damp soil. day 1: scoop off the moldy surface.",
+        "mushy water or mouldy soil, it's the same too-wet problem"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-11__plant-doc__f2-which-one-is-yours__01",
+      "date": "2026-12-11",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "notes: spots on your alocasia leaves. which one is yours?",
+      "caption": "Notes: look under the leaves first 🔍 #planttok #plantcare #houseplants #plantparent #alocasia",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/01/01.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/01/02.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/01/03.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/01/04.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/01/05.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/01/06.jpg"
+      ],
+      "slide_text": [
+        "notes: spots on your alocasia leaves. which one is yours? 🔍",
+        "1 · tiny yellow speckles\nmites or stress → rinse the leaves, isolate the plant.",
+        "2 · wet leaves, brown or yellow patches\nleaf spot → keep water off the leaves, no misting.",
+        "3 · tiny bugs under the leaf\nsap-suckers → wipe them off, isolate the plant.",
+        "I couldn't tell, so I scanned it: leaf spot. day 1: remove the badly spotted leaf with clean scissors.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-11__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-11",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "white spots on your pothos? which one is yours",
+      "caption": "White doesn't always mean the same thing 🔍 #planttok #plantcare #houseplants #plantparent #pothos",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-11/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "white spots on your pothos? which one is yours 🔍",
+        "1 · white powder on the leaf\npowdery mildew → more air, water the soil not the leaves, remove the worst leaf.",
+        "2 · white bits and tiny bugs on the leaf\npests → wipe them off, isolate the plant.",
+        "3 · white fuzz on the soil\nmold on the mix → scoop it off, let the top dry out.",
+        "couldn't tell, so I scanned it: mold growing on the potting mix. day 1: remove the visible soil growth.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-11__plant-doc__f3-mistake-i-made__01",
+      "date": "2026-12-11",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "my peace lily got brown patches, so I repotted it. wrong move",
+      "caption": "Peace lilies tell you what they need with their leaves 🌿 #planttok #plantcare #houseplants #plantparent #peacelily",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/01/01.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/01/02.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/01/03.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/01/04.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/01/05.jpg"
+      ],
+      "slide_text": [
+        "my peace lily got brown patches, so I repotted it. wrong move 🌿",
+        "what I thought\nbrown on the leaves = something wrong with the roots.",
+        "scanned it after the repot didn't help: sun scorch. the brown patches stay, but day 1 is to move it out of direct sun.",
+        "what to do\nbright, indirect light, away from the strong sun at the window. the damaged patches won't turn green again.",
+        "read the leaves before you touch the roots"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-11__plant-doc__f3-mistake-i-made__02",
+      "date": "2026-12-11",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "I watered my monstera every sunday no matter what",
+      "caption": "Water by the soil, not the calendar 💧 #planttok #plantcare #houseplants #plantparent #monstera",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/02/01.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/02/02.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/02/03.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/02/04.jpg",
+        "media/2026-12-11/plant-doc/f3-mistake-i-made/02/05.jpg"
+      ],
+      "slide_text": [
+        "I watered my monstera every sunday no matter what. the leaves went yellow and brown 💧",
+        "what I thought\nsame day every week = good care.",
+        "scanned it: likely underwatering. day 1: check the soil before watering.",
+        "what to do\nfeel the soil a few centimetres down. dry = water thoroughly and let it drain; wet = wait.",
+        "water by the soil, not the calendar"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-11__plant-doc__f6-dont-toss-it-yet__01",
+      "date": "2026-12-11",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "about to throw out your poinsettia because it's dropping leaves? check these 3 first",
+      "caption": "Poinsettias are Mexican shrubs, they hate cold drafts 🎄 #planttok #plantcare #houseplants #plantparent #poinsettia",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/01/01.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/01/02.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/01/03.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/01/04.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/01/05.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/01/06.jpg"
+      ],
+      "slide_text": [
+        "about to throw out your poinsettia because it's dropping leaves? check these 3 things first 🎄",
+        "the stems\nstill firm and green = still alive.",
+        "the foil\nif the pot sits in water inside the foil, it's fixable: pierce the foil and drain it.",
+        "the spot\nnext to a cold window or door = move it somewhere bright and warm.",
+        "mine kept dropping leaves, so I scanned it: cold stress. day 1: move it away from the cold window.",
+        "a poinsettia with fallen leaves can still be alive"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-11__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-11",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "amaryllis flopped and the bulb looks rough: not over yet",
+      "caption": "A rough-looking bulb can be a healthy one 🌺 #planttok #plantcare #houseplants #plantparent #amaryllis",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-11/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "amaryllis flopped over and the bulb looks rough? not over yet 🌺",
+        "the bulb\nfirm when you press it = alive. papery outer scales are normal.",
+        "the leaves or stalk\nstill green = it's growing. flopping is often weight or low light.",
+        "the roots\nlight, firm roots are good. only dark, mushy ones are a problem.",
+        "mine was out of its pot and looked rough, so I scanned it: looks healthy. keep it that way: water only when the top 3 cm of soil is dry.",
+        "a firm bulb is a living bulb"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-12__plant-doc__f2-which-one-is-yours__01",
+      "date": "2026-12-12",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "pothos leaves turning yellow: which one is yours",
+      "caption": "Same yellow leaf, three different stories 🌿 #planttok #plantcare #houseplants #plantparent #pothos",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/01/01.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/01/02.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/01/03.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/01/04.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/01/05.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/01/06.jpg"
+      ],
+      "slide_text": [
+        "pothos leaves turning yellow? which one is yours 🌿",
+        "1 · a yellow leaf low down, soil still wet\ntoo much water → let the top dry, empty the saucer.",
+        "2 · yellow leaves on a long, thin vine\nweak light → move it closer to a bright window.",
+        "3 · brown patches on the side facing the glass\nsun scorch or dry soil → pull it back from the window, check the soil.",
+        "mine had yellow leaves and I couldn't tell, so I scanned it: likely watering stress. day 1: check the soil moisture.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-12__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-12",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "tiny flies around your plant: which one is yours",
+      "caption": "Tiny flies, different pests 🪰 #planttok #plantcare #houseplants #plantparent #fungusgnats",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-12/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "tiny flies around your plant? which one is yours 🪰",
+        "1 · tiny dark flies over the soil\nfungus gnats → let the top of the soil dry before watering; yellow sticky traps catch the adults.",
+        "2 · white specks that flutter up from the leaves\nwhiteflies → check the underside of the leaves; trap the adults and wipe the leaves.",
+        "3 · traps fill up again within days\nsoil staying wet in more than one pot → water less, let every top layer dry.",
+        "mine were tiny dark flies near the soil, so I scanned it: fungus gnats, a strong match. day 1: let the soil surface dry.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-12__plant-doc__f3-mistake-i-made__01",
+      "date": "2026-12-12",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "I kept my peace lily's soil wet because it loves moisture",
+      "caption": "Moist and soggy aren't the same thing 💧 #planttok #plantcare #houseplants #plantparent #peacelily",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/01/01.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/01/02.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/01/03.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/01/04.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/01/05.jpg"
+      ],
+      "slide_text": [
+        "I kept my peace lily's soil wet because \"it loves moisture\". the leaves went limp and yellow 💧",
+        "what I thought\npeace lilies like it damp, so the soil should never dry.",
+        "scanned it: overwatering. yellow, drooping leaves and soil that stays wet.",
+        "what to do\ncheck the soil first and water only when the top 2–3 cm feels dry. empty the saucer. bright light, no harsh sun.",
+        "moist isn't the same as soaked"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-12__plant-doc__f3-mistake-i-made__02",
+      "date": "2026-12-12",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "I bought a plant for my dark corner because it looked nice",
+      "caption": "A dark corner is a real limit, not a style choice 🪴 #planttok #plantcare #houseplants #plantparent #lowlight",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/02/01.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/02/02.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/02/03.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/02/04.jpg",
+        "media/2026-12-12/plant-doc/f3-mistake-i-made/02/05.jpg"
+      ],
+      "slide_text": [
+        "I put a plant in the dark corner by my TV because it looked nice there. it stretched and dropped leaves 🪴",
+        "what I thought\nplants just sit there. any corner works.",
+        "scanned it: low light. a sparse, stretched stem and lower leaves falling.",
+        "what to do\nmove it near a bright window, but out of harsh midday sun; change spots gradually. for a dim room, pick ZZ or snake plant.",
+        "a dark corner isn't a spot for every plant"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-12__plant-doc__f6-dont-toss-it-yet__01",
+      "date": "2026-12-12",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "notes: spider plant with brown tips and limp leaves",
+      "caption": "Notes: brown tips look worse than they are 🌱 #planttok #plantcare #houseplants #plantparent #spiderplant",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/01/01.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/01/02.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/01/03.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/01/04.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/01/05.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/01/06.jpg"
+      ],
+      "slide_text": [
+        "notes: spider plant with brown tips and limp leaves? check these 3 things before you bin it 🌱",
+        "the roots\nslide it out: thick, firm, pale roots = still alive, even if the tips are brown.",
+        "the fat roots\nspider plants store water in them. firm and light = fine; mushy and dark = cut those off.",
+        "new growth\nfresh green leaves coming from the middle = it's still working.",
+        "scanned mine: leaf-tip browning from water stress or mineral buildup. day 1: check the pot's drainage.",
+        "brown tips are a nuisance, not a goodbye"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-12__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-12",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "big yellow crispy leaf in winter: check before you toss it",
+      "caption": "Slow in winter isn't dead 🌿 #planttok #plantcare #houseplants #plantparent #houseplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-12/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "a big leaf going yellow and crispy in winter? check these 3 things before you toss the plant 🌿",
+        "bulbs or roots at the base\nfirm, plump bulbs or roots = the plant is alive underneath.",
+        "new growth\na tiny new shoot or leaf coming up = it's still working.",
+        "black or mushy\nfirm and light = fine. black and soft = rot, cut it away.",
+        "mine had one big papery leaf, so I scanned it: dryness stress. day 1: check the soil before watering.",
+        "one crispy leaf isn't the end of the plant"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-13__plant-doc__f2-which-one-is-yours__01",
+      "date": "2026-12-13",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "monstera dropping leaves? which one is yours",
+      "caption": "Monsteras hate change more than they hate neglect 🌿 #planttok #plantcare #houseplants #plantparent #monstera",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/01/01.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/01/02.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/01/03.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/01/04.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/01/05.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/01/06.jpg"
+      ],
+      "slide_text": [
+        "monstera dropping leaves? which one is yours 🌿",
+        "1 · it dropped after you moved it\nshock → pick a bright spot and leave it there.",
+        "2 · brown spots on the leaves\nleaf spot, often with wet soil → check the soil first and let the top dry before watering.",
+        "3 · crispy brown edges\ndry air or too much sun → move it back from the heat and strong sun.",
+        "mine had spots and drops, so I scanned it: leaf spot, act this week. day 1: remove badly damaged leaves.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-13__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-13",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "new leaf on your vine curling or going dark: which one is yours",
+      "caption": "New growth is the first place stress shows 🪴 #planttok #plantcare #houseplants #plantparent #houseplants",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-13/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "newest leaf on your vine plant curling or turning dark? which one is yours 🪴",
+        "1 · soft, dark tip after a cold night\ncold draft → move it away from the glass and doors at night.",
+        "2 · dry, crispy dark tip\ndry air or too little water → check the soil and keep it away from heaters.",
+        "3 · pale or spotted new growth\nstrong direct sun or pests → shade it a little and check under the leaves.",
+        "mine's newest shoot looked damaged, so I scanned it: damaged new growth. day 1: gently check whether the dark tissue is soft or dry, and don't cut into healthy green.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-13__plant-doc__f3-mistake-i-made__01",
+      "date": "2026-12-13",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "I brought my aloe inside for winter and nearly killed it in 3 weeks",
+      "caption": "Indoors, the thing an aloe misses is light 🌵 #planttok #plantcare #houseplants #plantparent #aloe",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/01/01.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/01/02.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/01/03.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/01/04.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/01/05.jpg"
+      ],
+      "slide_text": [
+        "I brought my aloe inside for winter and nearly killed it in 3 weeks 🌵",
+        "what I thought\ninside is warm and safe, so same pot, same watering, any spot in the room.",
+        "scanned it: insufficient light, strong match. the leaves had grown long, narrow and pale instead of a compact rosette. day 1: move it to brighter light.",
+        "what to do\nbrightest window you have, and increase direct sun gradually so the leaves don't scorch. water only when the soil is dry.",
+        "indoors isn't automatically better. light is what an aloe misses"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-13__plant-doc__f3-mistake-i-made__02",
+      "date": "2026-12-13",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "notes: I kept my snake plant in a pot with no drainage hole",
+      "caption": "Notes: pebbles don't make a drainage hole 🌱 #planttok #plantcare #houseplants #plantparent #snakeplant",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/02/01.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/02/02.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/02/03.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/02/04.jpg",
+        "media/2026-12-13/plant-doc/f3-mistake-i-made/02/05.jpg"
+      ],
+      "slide_text": [
+        "notes: I kept my snake plant in a pot with no drainage hole for a year. one leaf started to rot",
+        "what I thought\na layer of pebbles at the bottom is enough.",
+        "scanned the leaf with the brown patch: localized leaf rot or injury. day 1: cut the leaf below the brown area.",
+        "what to do\nuse a pot with a drainage hole, water only when the soil has dried completely, and keep the leaves dry.",
+        "pebbles don't fix drainage, holes do"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-13__plant-doc__f6-dont-toss-it-yet__01",
+      "date": "2026-12-13",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "about to throw out a stretched succulent? check these 3 things first",
+      "caption": "Leggy isn't dead, it's asking for light 🌵 #planttok #plantcare #houseplants #plantparent #succulent",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/01/01.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/01/02.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/01/03.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/01/04.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/01/05.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/01/06.jpg"
+      ],
+      "slide_text": [
+        "about to throw out a stretched-out succulent? check these 3 things first 🌵",
+        "the leaves\nplump, firm leaves = alive. a leaf that pulls off clean can even root.",
+        "the stem\nfirm and pale green = alive. cut away any brown dead part and keep the firm tissue.",
+        "the colour\nblack and mushy = rot. stretched and leaning with firm leaves is a different problem.",
+        "mine was stretched and leaning, so I scanned it: insufficient light. day 1: move it to brighter light.",
+        "stretched isn't dead, it just wants more light"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-13__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-13",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "bought a kalanchoe in full bloom and now it's stretching? it's not dead",
+      "caption": "A kalanchoe is not done just because it looks tired 🌸 #planttok #plantcare #houseplants #plantparent #kalanchoe",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-13/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "bought a kalanchoe in full bloom and now it's stretching and tired? it's not dead 🌸",
+        "the leaves\nfirm and green = alive.",
+        "the older leaves\na few pale or tired lower leaves are normal. what matters is the growth on top.",
+        "new buds or growth\nfresh buds or small new leaves = it's adjusting.",
+        "mine was stretching toward the window, so I scanned it: low light. day 1: move it to brighter light.",
+        "shop to home is a shock, not a death sentence"
+      ],
+      "video": ""
     }
   ],
   "registry": [
@@ -447,5 +1415,5 @@
       ]
     }
   ],
-  "generated": "2026-12-06T01:13:24"
+  "generated": "2026-12-06T02:19:55"
 }
