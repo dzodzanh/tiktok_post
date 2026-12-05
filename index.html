@@ -177,7 +177,8 @@ async function copyText(text, btn) {
     btn.textContent = "Đã copy"; btn.classList.add("ok");
     setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("ok"); }, 1500);
   } catch (e) {
-    const target = btn.closest(".field-row").querySelector(".field-text");
+    const row = btn.closest(".field-row");
+    const target = row ? row.querySelector(".field-text") : btn.closest(".stext-row").querySelector(".tx");
     const range = document.createRange(); range.selectNodeContents(target);
     const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range);
     toast("Đã bôi đen, bấm Copy của máy");
@@ -372,8 +373,44 @@ function postCard(p) {
     open.textContent = "Mở video ↗";
     actions.appendChild(open);
   }
-  card.append(head, strip, field("Title", p.title), field("Caption", p.caption), reminders, actions);
+  const parts = [head, strip];
+  const st = slideTexts(p);
+  if (st) parts.push(st);
+  parts.push(field("Title", p.title), field("Caption", p.caption), reminders, actions);
+  card.append(...parts);
   return card;
+}
+
+// Text the poster adds on each slide in TikTok: one row per slide (thumbnail + text + Copy).
+function slideTexts(p) {
+  if (p.video) return null;
+  const rows = (p.slide_text || []).map((text, k) => ({ img: p.slides[k], tag: String(k + 1), text }));
+  if (!rows.length) return null;
+  const wrap = document.createElement("div"); wrap.className = "stext";
+  const l = document.createElement("span"); l.className = "label"; l.textContent = "Chữ chèn lên từng ảnh";
+  const list = document.createElement("ol"); list.className = "stext-list";
+  rows.forEach((r, k) => {
+    const li = document.createElement("li"); li.className = "stext-row";
+    if (r.img) {
+      const im = document.createElement("img"); im.src = r.img; im.alt = `Ảnh ${r.tag}`; im.loading = "lazy";
+      im.style.cursor = "zoom-in"; im.addEventListener("click", () => openLightbox(p, k));
+      li.appendChild(im);
+    } else {
+      const tc = document.createElement("span"); tc.className = "tc"; tc.textContent = r.tag; li.appendChild(tc);
+    }
+    const tx = document.createElement("div"); tx.className = "tx" + (r.text ? "" : " empty");
+    tx.textContent = r.text ? `${r.tag}. ${r.text}` : `${r.tag}. không chèn chữ`;
+    li.appendChild(tx);
+    if (r.text) {
+      const b = document.createElement("button"); b.className = "copy"; b.type = "button"; b.textContent = "Copy";
+      b.setAttribute("aria-label", `Copy chữ ${r.tag}`);
+      b.addEventListener("click", () => copyText(r.text, b));
+      li.appendChild(b);
+    } else li.appendChild(document.createElement("span"));
+    list.appendChild(li);
+  });
+  wrap.append(l, list);
+  return wrap;
 }
 
 function chip(label, pressed, onClick, count) {

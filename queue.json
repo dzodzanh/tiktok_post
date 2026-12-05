@@ -1,6 +1,226 @@
 {
-  "posts": [],
+  "posts": [
+    {
+      "key": "2026-12-07__plant-doc__f2-which-one-is-yours__01",
+      "date": "2026-12-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "pothos brown spots: which one is yours",
+      "caption": "Took me way too long to figure out which one mine was 🌿 #planttok #plantcare #houseplants #plantparent #pothos",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/01.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/02.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/03.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/04.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/05.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/06.jpg"
+      ],
+      "slide_text": [
+        "pothos leaves getting brown spots with yellow edges? which one is yours 🌿",
+        "1 · crispy tan patches on the sunny side\nsunburn → move it out of direct sun.",
+        "2 · dark spots with a yellow ring\nleaf spot, usually from leaves staying wet → water the soil, not the leaves; cut off the worst leaf.",
+        "3 · yellow lower leaves + wet soil\ntoo much water → let the top dry.",
+        "mine had spots with yellow edges, so I scanned it: leaf spot. overwatering was the second suspect.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-07__plant-doc__f2-which-one-is-yours__02",
+      "date": "2026-12-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f2-which-one-is-yours",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "first plant, first yellow leaves: which one is yours",
+      "caption": "I panicked over one yellow leaf. Don't be me 🌱 #planttok #plantcare #houseplants #plantparent #plantdoctor",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/02/01.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/02/02.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/02/03.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/02/04.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/02/05.jpg",
+        "media/2026-12-07/plant-doc/f2-which-one-is-yours/02/06.jpg"
+      ],
+      "slide_text": [
+        "first plant, first yellow leaves… which one is yours? 🌱",
+        "1 · one old leaf at the bottom\nnormal ageing, nothing to fix.",
+        "2 · several yellow + wet soil\ntoo much water → only water when the top feels dry.",
+        "3 · pale new leaves\nnot enough light → move it to your brightest window.",
+        "mine looked like 2 and 3 at once, so I scanned it: possible overwatering. natural ageing was the other suspect.",
+        "which one is yours? 1, 2 or 3?"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-07__plant-doc__f3-mistake-i-made__01",
+      "date": "2026-12-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "notes: same spot all winter, plants leaning to the window",
+      "caption": "Notes to self for every December ☀️ #planttok #plantcare #houseplants #plantparent #lightguide",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/01/01.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/01/02.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/01/03.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/01/04.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/01/05.jpg"
+      ],
+      "slide_text": [
+        "notes: I left my plants in the same spot all winter. they started leaning toward the window ☀️",
+        "what I thought\n\"it's fine where it was in summer\"",
+        "scanned the worst one: leggy growth from insufficient light. winter light is weaker and shorter.",
+        "what I changed\nmoved everything closer to the glass; south and west windows get the most, north the least; turn the pot every week.",
+        "summer spot ≠ winter spot"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-07__plant-doc__f3-mistake-i-made__02",
+      "date": "2026-12-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f3-mistake-i-made",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "supermarket basil in the fridge went black",
+      "caption": "Parsley and cilantro are fine in the fridge. Basil isn't 🌿 #planttok #plantcare #houseplants #plantparent #basil",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/02/01.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/02/02.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/02/03.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/02/04.jpg",
+        "media/2026-12-07/plant-doc/f3-mistake-i-made/02/05.jpg"
+      ],
+      "slide_text": [
+        "I kept supermarket basil in the fridge. it went black in a day 🌿",
+        "what everyone does\nfresh herbs → fridge.",
+        "scanned the sad leftovers: leaf spot, with cold damage as the other suspect. cold, damp leaves are exactly where it starts.",
+        "what works\nstems in a glass of water on the counter like flowers, change the water every 2 days; with roots → pot it in a sunny window.",
+        "basil isn't a salad green, it's a flower"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-07__plant-doc__f6-dont-toss-it-yet__01",
+      "date": "2026-12-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "droopy peace lily: check these 3 things first",
+      "caption": "Peace lilies are drama queens. Check before you bin it 💧 #planttok #plantcare #houseplants #plantparent #peacelily",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/01/01.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/01/02.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/01/03.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/01/04.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/01/05.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/01/06.jpg"
+      ],
+      "slide_text": [
+        "about to throw out your droopy peace lily? check these 3 things first 💧",
+        "the soil\nbone dry? it's thirsty, not dying; water and it perks up in hours.",
+        "the roots\nslide it out; firm white roots = it can recover.",
+        "the centre\nnew leaves still coming from the middle = alive.",
+        "mine was drooping across the whole plant, so I scanned it: likely underwatering. day 1: check the soil and water if dry.",
+        "a droopy peace lily is a warning, not a goodbye"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-07__plant-doc__f6-dont-toss-it-yet__02",
+      "date": "2026-12-07",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "f6-dont-toss-it-yet",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "yellow leaves and wet soil: check the roots first",
+      "caption": "I almost binned this one. Check the roots first 🥲 #planttok #plantcare #houseplants #plantparent #plantrescue",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/02/01.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/02/02.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/02/03.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/02/04.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/02/05.jpg",
+        "media/2026-12-07/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
+      ],
+      "slide_text": [
+        "about to throw out a plant with yellow leaves and wet soil? check the roots first 🥲",
+        "stem\nstill firm at the base = not over.",
+        "roots\nsome white, firm roots left = savable; cut only the brown mushy ones.",
+        "new growth\nany tiny new leaf = it's fighting.",
+        "mine was borderline, so I scanned it: overwatering. day 1: pause watering and check the soil.",
+        "if the stem is firm, it's not over"
+      ],
+      "video": ""
+    }
+  ],
   "registry": [
+    {
+      "app": "crossi",
+      "app_name": "Crossi",
+      "accounts": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "app": "no-contact",
+      "app_name": "Better off",
+      "accounts": [
+        "Mira",
+        "Chloe",
+        "Luna",
+        "Emma",
+        "Lily"
+      ]
+    },
     {
       "app": "plant-doc",
       "app_name": "Plipo",
@@ -11,6 +231,14 @@
         "Ava Sullivan",
         "David",
         "Sam"
+      ]
+    },
+    {
+      "app": "stombers",
+      "app_name": "Stombers",
+      "accounts": [
+        "A",
+        "B"
       ]
     },
     {
@@ -65,5 +293,5 @@
       }
     }
   ],
-  "generated": "2026-12-05T02:06:23"
+  "generated": "2026-12-05T18:34:07"
 }
