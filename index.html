@@ -46,7 +46,8 @@
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body); }
-  .wrap { max-width: 560px; margin: 0 auto; padding-inline: 16px; padding-block: 20px 48px; display: grid; gap: 18px; }
+  .wrap { max-width: 560px; margin: 0 auto; padding-inline: 16px; padding-block: 20px 48px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .wrap > *, #list { min-width: 0; }
   header { display: grid; gap: 12px; }
   h1 { font: 700 1.75rem/1.1 var(--display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
   .sub { color: var(--muted); font-size: .9rem; margin: 0; }
@@ -69,10 +70,15 @@
   .acct { font: 600 .9rem var(--body); }
   .meta { color: var(--muted); font-size: .82rem; min-width: 0; }
 
-  .strip { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
-  .slide { flex: none; width: 31%; max-width: 150px; aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; position: relative;
-           border: 1px solid var(--line); background: var(--line); scroll-snap-align: start; cursor: zoom-in; padding: 0; }
+  .post > * { min-width: 0; max-width: 100%; }
+  .strip { display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; max-width: 100%; min-width: 0; -webkit-overflow-scrolling: touch; }
+  .scell { flex: none; width: 31%; max-width: 150px; min-width: 96px; display: grid; gap: 6px; align-content: start; scroll-snap-align: start; }
+  .slide { width: 100%; aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; position: relative;
+           border: 1px solid var(--line); background: var(--line); cursor: zoom-in; padding: 0; display: block; }
   .slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .dl { width: 100%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 8px; padding: 6px 8px;
+        font: 500 .78rem var(--body); cursor: pointer; }
+  .dl:disabled { opacity: .55; cursor: default; }
   .vid { width: min(240px, 70%); aspect-ratio: 9 / 16; max-width: 100%; border-radius: 10px; background: #000; display: block; }
   a.btn { text-align: center; text-decoration: none; box-sizing: border-box; }
   .slide b { position: absolute; left: 6px; top: 6px; font: 500 .68rem var(--mono); background: rgba(0,0,0,.6); color: #fff; padding: 1px 6px; border-radius: 6px; }
@@ -84,6 +90,17 @@
   .copy { flex: none; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 8px;
           padding: 5px 10px; font: 500 .8rem var(--body); cursor: pointer; }
   .copy.ok { color: var(--done); border-color: var(--done); }
+  .stext { display: grid; gap: 6px; min-width: 0; }
+  .stext-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; min-width: 0; }
+  .stext-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; align-items: start; min-width: 0;
+               background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+  .stext-row .pic { display: grid; gap: 6px; width: 96px; }
+  .stext-row .pic img { width: 96px; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 6px; display: block; }
+  .stext-row .body { display: grid; gap: 8px; min-width: 0; align-content: start; }
+  .stext-row .tag { font: 600 .68rem var(--mono); color: var(--muted); }
+  .stext-row .tx { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; min-width: 0; }
+  .stext-row .tx.empty { color: var(--muted); font-style: italic; font-size: .82rem; }
+  .stext-row .copy { justify-self: start; }
   .reminders { display: flex; flex-wrap: wrap; gap: 6px; }
   .rem { font-size: .8rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; padding: 3px 8px; }
   .rem-link { color: var(--accent); border-style: solid; border-color: var(--accent); text-decoration: none; font-weight: 600; padding: 6px 10px; }
@@ -338,12 +355,14 @@ function postCard(p) {
     v.playsInline = true; v.preload = "metadata"; if (p.slides[0]) v.poster = p.slides[0];
     strip.appendChild(v);
   } else p.slides.forEach((src, k) => {
+    const cell = document.createElement("div"); cell.className = "scell";
     const b = document.createElement("button"); b.className = "slide"; b.type = "button";
     b.setAttribute("aria-label", `Xem slide ${k + 1}`);
     const img = document.createElement("img"); img.src = src; img.alt = ""; img.loading = "lazy";
     const n = document.createElement("b"); n.textContent = k + 1;
     b.append(img, n); b.addEventListener("click", () => openLightbox(p, k));
-    strip.appendChild(b);
+    cell.append(b, dlButton(p, k));
+    strip.appendChild(cell);
   });
 
   const reminders = document.createElement("div"); reminders.className = "reminders";
@@ -381,32 +400,57 @@ function postCard(p) {
   return card;
 }
 
-// Text the poster adds on each slide in TikTok: one row per slide (thumbnail + text + Copy).
+// Download one slide: share sheet on iPhone (Lưu ảnh), plain download elsewhere.
+async function downloadSlide(post, k, btn) {
+  const label = btn.textContent;
+  btn.disabled = true; btn.textContent = "Đang tải…";
+  try {
+    const blob = await (await fetch(post.slides[k])).blob();
+    const file = new File([blob], `${baseName(post)}-${String(k + 1).padStart(2, "0")}.jpg`, { type: "image/jpeg" });
+    if (navigator.canShare && navigator.share && navigator.canShare({ files: [file] })) {
+      btn.disabled = false; btn.textContent = label;
+      await navigator.share({ files: [file] });
+      return;
+    }
+    const url = URL.createObjectURL(file);
+    const a = document.createElement("a"); a.href = url; a.download = file.name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+  } catch (e) {
+    if (!(e && e.name === "AbortError")) toast("Không tải được. Nhấn giữ ảnh → Lưu vào Ảnh");
+  } finally { btn.disabled = false; btn.textContent = label; }
+}
+
+function dlButton(post, k) {
+  const b = document.createElement("button"); b.className = "dl"; b.type = "button"; b.textContent = "Download";
+  b.setAttribute("aria-label", `Download slide ${k + 1}`);
+  b.addEventListener("click", () => downloadSlide(post, k, b));
+  return b;
+}
+
+// Text the poster adds on each slide in TikTok: one row per slide (slide number, text, Copy). Photos + Download live in the slide strip above.
 function slideTexts(p) {
   if (p.video) return null;
-  const rows = (p.slide_text || []).map((text, k) => ({ img: p.slides[k], tag: String(k + 1), text }));
+  const rows = (p.slide_text || []).map((text, k) => ({ img: p.slides[k], tag: String(k + 1), text, k }));
   if (!rows.length) return null;
   const wrap = document.createElement("div"); wrap.className = "stext";
   const l = document.createElement("span"); l.className = "label"; l.textContent = "Chữ chèn lên từng ảnh";
   const list = document.createElement("ol"); list.className = "stext-list";
-  rows.forEach((r, k) => {
+  rows.forEach(r => {
     const li = document.createElement("li"); li.className = "stext-row";
-    if (r.img) {
-      const im = document.createElement("img"); im.src = r.img; im.alt = `Ảnh ${r.tag}`; im.loading = "lazy";
-      im.style.cursor = "zoom-in"; im.addEventListener("click", () => openLightbox(p, k));
-      li.appendChild(im);
-    } else {
-      const tc = document.createElement("span"); tc.className = "tc"; tc.textContent = r.tag; li.appendChild(tc);
-    }
+    // Lee 05.12: không lặp ảnh ở đây — ảnh + Download nằm ở hàng slide phía trên; mục này chỉ có chữ + Copy.
+    const body = document.createElement("div"); body.className = "body";
+    const tag = document.createElement("span"); tag.className = "tag"; tag.textContent = `Slide ${r.tag}`;
     const tx = document.createElement("div"); tx.className = "tx" + (r.text ? "" : " empty");
-    tx.textContent = r.text ? `${r.tag}. ${r.text}` : `${r.tag}. không chèn chữ`;
-    li.appendChild(tx);
+    tx.textContent = r.text || "không chèn chữ";
+    body.append(tag, tx);
     if (r.text) {
       const b = document.createElement("button"); b.className = "copy"; b.type = "button"; b.textContent = "Copy";
-      b.setAttribute("aria-label", `Copy chữ ${r.tag}`);
+      b.setAttribute("aria-label", `Copy chữ slide ${r.tag}`);
       b.addEventListener("click", () => copyText(r.text, b));
-      li.appendChild(b);
-    } else li.appendChild(document.createElement("span"));
+      body.appendChild(b);
+    }
+    li.append(body);
     list.appendChild(li);
   });
   wrap.append(l, list);
