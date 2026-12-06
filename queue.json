@@ -25,11 +25,11 @@
         "media/2026-12-07/plant-doc/f2-which-one-is-yours/01/06.jpg"
       ],
       "slide_text": [
-        "pothos leaves getting brown spots with yellow edges? which one is yours 🌿",
+        "leaves getting brown spots with yellow edges? which one is yours 🌿",
         "1 · crispy tan patches on the sunny side\nsunburn → move it out of direct sun.",
         "2 · dark spots with a yellow ring\nleaf spot, usually from leaves staying wet → water the soil, not the leaves; cut off the worst leaf.",
         "3 · yellow lower leaves + wet soil\ntoo much water → let the top dry.",
-        "mine had spots with yellow edges, so I scanned it with Plipo: leaf spot. overwatering was the second suspect.",
+        "mine had spots with yellow edges, so I scanned it with Plipo: leaf spot.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -63,7 +63,7 @@
         "1 · one old leaf at the bottom\nnormal ageing, nothing to fix.",
         "2 · several yellow + wet soil\ntoo much water → only water when the top feels dry.",
         "3 · pale new leaves\nnot enough light → move it to your brightest window.",
-        "mine looked like 2 and 3 at once, so I scanned it with Plipo: possible overwatering. natural ageing was the other suspect.",
+        "mine looked like 2 and 3 at once, so I scanned it with Plipo: overwatering.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -94,7 +94,7 @@
       "slide_text": [
         "notes: I left my plants in the same spot all winter. they started leaning toward the window ☀️",
         "what I thought\n\"it's fine where it was in summer\"",
-        "scanned the worst one with Plipo: leggy growth from insufficient light. winter light is weaker and shorter.",
+        "scanned the worst one with Plipo: insufficient light. winter light is weaker and shorter.",
         "what I changed\nmoved everything closer to the glass; south and west windows get the most, north the least; turn the pot every week.",
         "summer spot ≠ winter spot"
       ],
@@ -126,7 +126,7 @@
       "slide_text": [
         "I kept supermarket basil in the fridge. it went black in a day 🌿",
         "what everyone does\nfresh herbs → fridge.",
-        "scanned the sad leftovers with Plipo: leaf spot, with cold damage as the other suspect. cold, damp leaves are exactly where it starts.",
+        "scanned the sad leftovers with Plipo: cold damage. the fridge is just too cold for basil.",
         "what works\nstems in a glass of water on the counter like flowers, change the water every 2 days; with roots → pot it in a sunny window.",
         "basil isn't a salad green, it's a flower"
       ],
@@ -161,7 +161,7 @@
         "the soil\nbone dry? it's thirsty, not dying; water and it perks up in hours.",
         "the roots\nslide it out; firm white roots = it can recover.",
         "the centre\nnew leaves still coming from the middle = alive.",
-        "mine was drooping across the whole plant, so I scanned it with Plipo: likely underwatering. day 1: check the soil and water if dry.",
+        "mine was drooping across the whole plant, so I scanned it with Plipo: underwatering. day 1: check the soil and water if dry.",
         "a droopy peace lily is a warning, not a goodbye"
       ],
       "video": ""
@@ -195,7 +195,7 @@
         "stem\nstill firm at the base = not over.",
         "roots\nsome white, firm roots left = savable; cut only the brown mushy ones.",
         "new growth\nany tiny new leaf = it's fighting.",
-        "mine was borderline, so I scanned it with Plipo: overwatering. day 1: pause watering and check the soil.",
+        "mine was borderline, so I scanned it with Plipo: overwatering. day 1: empty the saucer.",
         "if the stem is firm, it's not over"
       ],
       "video": ""
@@ -1415,5 +1415,5 @@
       ]
     }
   ],
-  "generated": "2026-12-06T12:30:30"
+  "generated": "2026-12-06T22:29:32"
 }
