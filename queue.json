@@ -1029,7 +1029,7 @@
         "1 · a yellow leaf low down, soil still wet\ntoo much water → let the top dry, empty the saucer.",
         "2 · yellow leaves on a long, thin vine\nweak light → move it closer to a bright window.",
         "3 · brown patches on the side facing the glass\nsun scorch or dry soil → pull it back from the window, check the soil.",
-        "mine had yellow leaves and I couldn't tell, so I scanned it with Plipo: likely watering stress. day 1: check the soil moisture.",
+        "mine had yellow leaves and I couldn't tell, so I scanned it with Plipo: overwatering. day 1: check the soil and empty the saucer.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -1063,7 +1063,7 @@
         "1 · tiny dark flies over the soil\nfungus gnats → let the top of the soil dry before watering; yellow sticky traps catch the adults.",
         "2 · white specks that flutter up from the leaves\nwhiteflies → check the underside of the leaves; trap the adults and wipe the leaves.",
         "3 · traps fill up again within days\nsoil staying wet in more than one pot → water less, let every top layer dry.",
-        "mine were tiny dark flies near the soil, so I scanned it with Plipo: fungus gnats, a strong match. day 1: let the soil surface dry.",
+        "mine were tiny dark flies near the soil, so I scanned it with Plipo: fungus gnats. day 1: let the soil surface dry.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -1095,7 +1095,7 @@
         "I kept my peace lily's soil wet because \"it loves moisture\". the leaves went limp and yellow 💧",
         "what I thought\npeace lilies like it damp, so the soil should never dry.",
         "scanned it with Plipo: overwatering. yellow, drooping leaves and soil that stays wet.",
-        "what to do\ncheck the soil first and water only when the top 2–3 cm feels dry. empty the saucer. bright light, no harsh sun.",
+        "what to do\ncheck the soil first and water only when the top inch feels dry. empty the saucer. bright light, no harsh sun.",
         "moist isn't the same as soaked"
       ],
       "video": ""
@@ -1126,7 +1126,7 @@
       "slide_text": [
         "I put a plant in the dark corner by my TV because it looked nice there. it stretched and dropped leaves 🪴",
         "what I thought\nplants just sit there. any corner works.",
-        "scanned it with Plipo: low light. a sparse, stretched stem and lower leaves falling.",
+        "scanned it with Plipo: insufficient light. a sparse, stretched stem and lower leaves falling.",
         "what to do\nmove it near a bright window, but out of harsh midday sun; change spots gradually. for a dim room, pick ZZ or snake plant.",
         "a dark corner isn't a spot for every plant"
       ],
@@ -1161,7 +1161,7 @@
         "the roots\nslide it out: thick, firm, pale roots = still alive, even if the tips are brown.",
         "the fat roots\nspider plants store water in them. firm and light = fine; mushy and dark = cut those off.",
         "new growth\nfresh green leaves coming from the middle = it's still working.",
-        "scanned mine with Plipo: leaf-tip browning from water stress or mineral buildup. day 1: check the pot's drainage.",
+        "scanned mine with Plipo: overwatering. day 1: check the soil and drainage.",
         "brown tips are a nuisance, not a goodbye"
       ],
       "video": ""
@@ -1195,7 +1195,7 @@
         "bulbs or roots at the base\nfirm, plump bulbs or roots = the plant is alive underneath.",
         "new growth\na tiny new shoot or leaf coming up = it's still working.",
         "black or mushy\nfirm and light = fine. black and soft = rot, cut it away.",
-        "mine had one big papery leaf, so I scanned it with Plipo: dryness stress. day 1: check the soil before watering.",
+        "mine had one big papery leaf, so I scanned it with Plipo: water stress. day 1: check the soil and water if dry.",
         "one crispy leaf isn't the end of the plant"
       ],
       "video": ""
@@ -1415,5 +1415,5 @@
       ]
     }
   ],
-  "generated": "2026-12-07T04:18:02"
+  "generated": "2026-12-07T04:36:57"
 }
