@@ -1229,7 +1229,7 @@
         "1 · it dropped after you moved it\nshock → pick a bright spot and leave it there.",
         "2 · brown spots on the leaves\nleaf spot, often with wet soil → check the soil first and let the top dry before watering.",
         "3 · crispy brown edges\ndry air or too much sun → move it back from the heat and strong sun.",
-        "mine had spots and drops, so I scanned it with Plipo: leaf spot, act this week. day 1: remove badly damaged leaves.",
+        "mine had crispy edges and drops, so I scanned it with Plipo: underwatering, act now. day 1: check the soil before watering.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -1263,7 +1263,7 @@
         "1 · soft, dark tip after a cold night\ncold draft → move it away from the glass and doors at night.",
         "2 · dry, crispy dark tip\ndry air or too little water → check the soil and keep it away from heaters.",
         "3 · pale or spotted new growth\nstrong direct sun or pests → shade it a little and check under the leaves.",
-        "mine's newest shoot looked damaged, so I scanned it with Plipo: damaged new growth. day 1: gently check whether the dark tissue is soft or dry, and don't cut into healthy green.",
+        "mine's newest shoot looked damaged, so I scanned it with Plipo: new-leaf unfurling damage. day 1: leave the new leaf alone.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -1294,7 +1294,7 @@
       "slide_text": [
         "I brought my aloe inside for winter and nearly killed it in 3 weeks 🌵",
         "what I thought\ninside is warm and safe, so same pot, same watering, any spot in the room.",
-        "scanned it with Plipo: insufficient light, strong match. the leaves had grown long, narrow and pale instead of a compact rosette. day 1: move it to brighter light.",
+        "scanned it with Plipo: insufficient light. the leaves had grown long, narrow and pale instead of a compact rosette. day 1: move it to brighter light.",
         "what to do\nbrightest window you have, and increase direct sun gradually so the leaves don't scorch. water only when the soil is dry.",
         "indoors isn't automatically better. light is what an aloe misses"
       ],
@@ -1324,9 +1324,9 @@
         "media/2026-12-13/plant-doc/f3-mistake-i-made/02/05.jpg"
       ],
       "slide_text": [
-        "notes: I kept my snake plant in a pot with no drainage hole for a year. one leaf started to rot",
+        "notes: I kept my snake plant in a pot with no drainage hole for a year. one leaf got a brown patch",
         "what I thought\na layer of pebbles at the bottom is enough.",
-        "scanned the brown-patched leaf with Plipo: localized leaf rot or injury. day 1: cut the leaf below the brown area.",
+        "scanned the brown-patched leaf with Plipo: mechanical leaf damage, not rot. lucky this time. day 1: protect the damaged leaf.",
         "what to do\nuse a pot with a drainage hole, water only when the soil has dried completely, and keep the leaves dry.",
         "pebbles don't fix drainage, holes do"
       ],
@@ -1395,7 +1395,7 @@
         "the leaves\nfirm and green = alive.",
         "the older leaves\na few pale or tired lower leaves are normal. what matters is the growth on top.",
         "new buds or growth\nfresh buds or small new leaves = it's adjusting.",
-        "mine was stretching toward the window, so I scanned it with Plipo: low light. day 1: move it to brighter light.",
+        "mine was stretching toward the window, so I scanned it with Plipo: insufficient light. day 1: move it to brighter light.",
         "shop to home is a shock, not a death sentence"
       ],
       "video": ""
@@ -1415,5 +1415,5 @@
       ]
     }
   ],
-  "generated": "2026-12-07T04:36:57"
+  "generated": "2026-12-07T04:55:25"
 }
