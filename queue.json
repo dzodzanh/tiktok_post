@@ -227,9 +227,9 @@
       "slide_text": [
         "notes: monstera yellow leaves. which one is yours? 🌿",
         "1 · one or two old leaves at the bottom\nnormal ageing → let them go, nothing to fix.",
-        "2 · several yellow leaves + wet soil\ntoo much water → feel the soil a few centimetres down; wet = wait, and empty the saucer.",
+        "2 · several yellow leaves + wet soil\ntoo much water → feel the soil an inch down; wet = wait, and empty the saucer.",
         "3 · pale, yellow-green all over\nnot enough light → move it to brighter indirect light.",
-        "couldn't tell 1 from 2, so I scanned it with Plipo: likely overwatering. natural ageing was the other suspect.",
+        "couldn't tell 1 from 2, so I scanned it with Plipo: natural leaf ageing. day 1: remove only the fully yellow leaves.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -262,8 +262,8 @@
         "christmas cactus limp and not blooming? which one is yours 🎄",
         "1 · no buds, but it looks healthy\nit needs long dark nights and cooler air for a few weeks to set buds. keep it away from lamps in the evening.",
         "2 · fuzzy threads at the stem joints\ntan threads are normal aerial roots. white cottony blobs are mealybugs: isolate it and wipe them off.",
-        "3 · limp, wrinkled segments\nsoil too dry or too wet for too long. feel a few centimetres down before watering and pour away standing water.",
-        "mine was limp and I couldn't tell why, so I scanned it with Plipo: mealybugs. day 1: isolate it and check the stems and leaf joints.",
+        "3 · limp, wrinkled segments\nsoil too dry or too wet for too long. feel an inch down before watering and pour away standing water.",
+        "mine was limp and I couldn't tell why, so I scanned it with Plipo: underwatering. day 1: check the mix before watering.",
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
@@ -294,8 +294,8 @@
       "slide_text": [
         "my plant was drooping so I stopped watering it, sure I'd drowned it. wrong call 💧",
         "what I thought\ndroopy leaves = too much water.",
-        "scanned it with Plipo when it got worse: water stress, likely underwatering. low light was the other suspect.",
-        "what to do\nfeel the soil a few centimetres down before deciding. dry = water thoroughly and let it drain; wet = wait. skip the fixed schedule.",
+        "scanned it with Plipo when it got worse: underwatering.",
+        "what to do\nfeel the soil an inch down before deciding. dry = water thoroughly and let it drain; wet = wait. skip the fixed schedule.",
         "droopy can mean thirsty or drowning. check the soil first"
       ],
       "video": ""
@@ -326,7 +326,7 @@
       "slide_text": [
         "the foil on my poinsettia drowned it 🎄",
         "what I did\nleft it in the shiny foil and watered it like any other plant.",
-        "scanned it with Plipo when the leaves started falling: severe water stress, likely from roots staying too wet.",
+        "scanned it with Plipo when the leaves started falling: overwatering. day 1: drain the pot and empty the standing water.",
         "what to do\ntake the foil off or poke holes in it, and pour away any water sitting in the outer pot after watering. feel the soil first.",
         "pretty foil, wet roots"
       ],
@@ -358,10 +358,10 @@
       ],
       "slide_text": [
         "about to throw out your snake plant because the tips went brown? check these 3 things first 🥲",
-        "the soil\nfeel a few centimetres down. dry all the way = water it well and let it drain; wet = wait.",
+        "the soil\nfeel an inch or two down. dry all the way = water it well and let it drain; wet = wait.",
         "the leaves\nstill firm and upright = healthy. only the tips are brown = cosmetic, trim just the brown bit.",
         "the base\nfirm at the soil line = fine. soft, mushy or smelly = rot, cut back to firm tissue.",
-        "mine had browned tips, so I scanned it with Plipo: dry, browned leaf tips. day 1: check the soil before watering.",
+        "mine had browned tips, so I scanned it with Plipo: dry leaf tips from moisture stress. day 1: check the soil before watering.",
         "brown tips on a snake plant are a clue, not a goodbye"
       ],
       "video": ""
@@ -391,11 +391,11 @@
         "media/2026-12-08/plant-doc/f6-dont-toss-it-yet/02/06.jpg"
       ],
       "slide_text": [
-        "aloe turning brown and soft? don't bin it yet 🌵",
+        "plant turning brown and soft at the base? don't bin it yet 🌵",
         "firm, plump leaves\nany leaf that's still firm and green can be saved. cut off the mushy ones.",
         "the roots\nslide it out: firm, light roots = alive. dark, mushy, smelly ones = rot, trim them off.",
         "the base\nsoft and brown at the bottom means rot is climbing. cut above it into firm green tissue and let the cut dry for a few days.",
-        "mine had gone soft and brown, so I scanned it with Plipo: likely root rot from overly wet soil. today: check the soil and empty the saucer.",
+        "mine had gone soft and brown, so I scanned it with Plipo: root rot. day 1: check the roots today.",
         "one firm leaf or a pup can start over"
       ],
       "video": ""
@@ -1415,5 +1415,5 @@
       ]
     }
   ],
-  "generated": "2026-12-06T22:29:32"
+  "generated": "2026-12-07T02:36:26"
 }
