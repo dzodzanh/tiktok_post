@@ -2003,6 +2003,162 @@
         "which one is yours? 1, 2 or 3?"
       ],
       "video": ""
+    },
+    {
+      "key": "2026-12-22__plant-doc__a7-ten-different__01",
+      "date": "2026-12-22",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "a7-ten-different",
+      "number": "01",
+      "variant": "",
+      "accounts": [
+        "Sofia"
+      ],
+      "title": "10 different caladiums",
+      "caption": "Which caladium would you pick? 🌿 #planttok #plantcare #houseplants #plantparent #caladiums",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-22/plant-doc/a7-ten-different/01/01.jpg",
+        "media/2026-12-22/plant-doc/a7-ten-different/01/02.jpg"
+      ],
+      "slide_text": [
+        "",
+        "not sure which caladium you have? I snap a photo and Plipo names it 📸"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-22__plant-doc__a7-ten-different__02",
+      "date": "2026-12-22",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "a7-ten-different",
+      "number": "02",
+      "variant": "",
+      "accounts": [
+        "David"
+      ],
+      "title": "10 different ferns",
+      "caption": "Which fern would you pick? 🌿 #planttok #plantcare #houseplants #plantparent #ferns",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-22/plant-doc/a7-ten-different/02/01.jpg",
+        "media/2026-12-22/plant-doc/a7-ten-different/02/02.jpg"
+      ],
+      "slide_text": [
+        "",
+        "not sure which fern you have? I snap a photo and Plipo names it 📸"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-22__plant-doc__a7-ten-different__03",
+      "date": "2026-12-22",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "a7-ten-different",
+      "number": "03",
+      "variant": "",
+      "accounts": [
+        "Ava Sullivan"
+      ],
+      "title": "10 different monsteras",
+      "caption": "Which monstera would you pick? 🪴 #planttok #plantcare #houseplants #plantparent #monstera",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-22/plant-doc/a7-ten-different/03/01.jpg",
+        "media/2026-12-22/plant-doc/a7-ten-different/03/02.jpg"
+      ],
+      "slide_text": [
+        "",
+        "not sure which monstera you have? I snap a photo and Plipo names it 📸"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-22__plant-doc__a7-ten-different__04",
+      "date": "2026-12-22",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "a7-ten-different",
+      "number": "04",
+      "variant": "",
+      "accounts": [
+        "Leaf Journal"
+      ],
+      "title": "10 different orchids",
+      "caption": "Notes: ten orchids, which one would you keep? 🌸 #planttok #plantcare #houseplants #plantparent #orchids",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-22/plant-doc/a7-ten-different/04/01.jpg",
+        "media/2026-12-22/plant-doc/a7-ten-different/04/02.jpg"
+      ],
+      "slide_text": [
+        "",
+        "notes: not sure which orchid you have? I snap a photo and Plipo names it 📸"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-22__plant-doc__a7-ten-different__05",
+      "date": "2026-12-22",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "a7-ten-different",
+      "number": "05",
+      "variant": "",
+      "accounts": [
+        "Sam"
+      ],
+      "title": "10 different tomatoes",
+      "caption": "Which tomato would you pick? 🍅 #planttok #plantcare #houseplants #plantparent #tomatoes",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-22/plant-doc/a7-ten-different/05/01.jpg",
+        "media/2026-12-22/plant-doc/a7-ten-different/05/02.jpg"
+      ],
+      "slide_text": [
+        "",
+        "mine started splitting open, so I snapped a photo. Plipo told me why and gave me a 7-day plan 🍅"
+      ],
+      "video": ""
+    },
+    {
+      "key": "2026-12-22__plant-doc__a7-ten-different__06",
+      "date": "2026-12-22",
+      "app": "plant-doc",
+      "app_name": "Plipo",
+      "format": "a7-ten-different",
+      "number": "06",
+      "variant": "",
+      "accounts": [
+        "Ava"
+      ],
+      "title": "10 different echeverias",
+      "caption": "Which echeveria would you pick? 🌵 #planttok #plantcare #houseplants #plantparent #succulents",
+      "music": "pick a calm trending sound in-app",
+      "music_url": "",
+      "is_aigc": false,
+      "slides": [
+        "media/2026-12-22/plant-doc/a7-ten-different/06/01.jpg",
+        "media/2026-12-22/plant-doc/a7-ten-different/06/02.jpg"
+      ],
+      "slide_text": [
+        "",
+        "not sure which echeveria you have? I snap a photo and Plipo names it 📸"
+      ],
+      "video": ""
     }
   ],
   "registry": [
@@ -2019,5 +2175,5 @@
       ]
     }
   ],
-  "generated": "2026-12-19T11:10:10"
+  "generated": "2026-12-22T00:04:28"
 }
